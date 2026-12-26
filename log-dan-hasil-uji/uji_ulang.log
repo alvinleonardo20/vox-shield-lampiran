@@ -1,0 +1,17 @@
+pos Kirim biasa                    {'asli': 140} | etnis {'asli': 40}
+pos Diteruskan sekali lagi         {'asli': 140} | etnis {'asli': 40}
+pos Kompresi berat 12 kbps         {'asli': 140} | etnis {'asli': 40}
+pos MP3 32 kbps                    {'asli': 140} | etnis {'asli': 40}
+pos Telepon kabel G.711            {'asli': 140} | etnis {'asli': 40}
+pos Seluler 2G                     {'asli': 140} | etnis {'asli': 40}
+pos Derau ruangan 20 dB            {'asli': 137, 'tanpa tanda': 1, 'ada sisipan': 2} | etnis {'asli': 38, 'ada sisipan': 2}
+pos Awal terpotong                 {'asli': 140} | etnis {'asli': 40}
+pos Pembersih derau                {'asli': 140} | etnis {'asli': 40}
+pos Kecepatan -3%                  {'asli': 140} | etnis {'asli': 40}
+pos Kecepatan +3%                  {'asli': 140} | etnis {'asli': 40}
+neg Rekaman asli tanpa tanda       {'tanpa tanda': 139, 'isi berbeda': 1} | etnis {'tanpa tanda': 40}
+neg Tanda milik orang lain         {'isi berbeda': 54, 'tanpa tanda': 86} | etnis {'tanpa tanda': 24, 'isi berbeda': 16}
+neg Tanda disalin ke pesan lain    {'isi berbeda': 140} | etnis {'isi berbeda': 40}
+neg Sisipan 4 detik                {'ada sisipan': 140} | etnis {'ada sisipan': 40}
+neg Sisipan 2 detik bertanda       {'ada sisipan': 140} | etnis {'ada sisipan': 40}
+1092.2061395645142

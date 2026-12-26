@@ -1,0 +1,2341 @@
+no,penutur,kelompok,keadaan,putusan,putusan_benar,tepat,skor_tanda,kecocokan_isi,jendela_rendah_berturut
+1,NInd201_M_J,asli,Kirim biasa,asli,asli,1,1.2728,0.9066,0
+2,NInd201_M_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0483,0.8702,0
+3,NInd201_M_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.025,0.8716,0
+4,NInd201_M_J,asli,MP3 32 kbps,asli,asli,1,1.5928,0.9374,0
+5,NInd201_M_J,asli,Telepon kabel G.711,asli,asli,1,1.7318,0.9541,0
+6,NInd201_M_J,asli,Seluler 2G,asli,asli,1,0.8076,0.8746,0
+7,NInd201_M_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6378,0.8015,2
+8,NInd201_M_J,asli,Awal terpotong,asli,asli,1,1.2228,0.8856,0
+9,NInd201_M_J,asli,Pembersih derau,asli,asli,1,1.5283,0.8938,0
+10,NInd201_M_J,asli,Kecepatan -3%,asli,asli,1,1.2914,0.9074,0
+11,NInd201_M_J,asli,Kecepatan +3%,asli,asli,1,1.2889,0.9039,0
+12,NInd201_M_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3239,0.0,
+13,NInd201_M_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5853,0.5149,
+14,NInd201_M_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.254,0.5154,
+15,NInd201_M_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0049,0.8227,16
+16,NInd201_M_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2426,0.8589,8
+17,NInd203_M_S,asli,Kirim biasa,asli,asli,1,1.2154,0.9018,0
+18,NInd203_M_S,asli,Diteruskan sekali lagi,asli,asli,1,0.9776,0.8744,0
+19,NInd203_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9943,0.868,0
+20,NInd203_M_S,asli,MP3 32 kbps,asli,asli,1,1.5618,0.9358,0
+21,NInd203_M_S,asli,Telepon kabel G.711,asli,asli,1,1.8399,0.9724,0
+22,NInd203_M_S,asli,Seluler 2G,asli,asli,1,0.9513,0.8907,0
+23,NInd203_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6197,0.8197,0
+24,NInd203_M_S,asli,Awal terpotong,asli,asli,1,1.164,0.8864,0
+25,NInd203_M_S,asli,Pembersih derau,asli,asli,1,1.6034,0.8945,0
+26,NInd203_M_S,asli,Kecepatan -3%,asli,asli,1,1.2193,0.9047,0
+27,NInd203_M_S,asli,Kecepatan +3%,asli,asli,1,1.1954,0.9041,0
+28,NInd203_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1877,0.0,
+29,NInd203_M_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3264,0.0,
+30,NInd203_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2668,0.5206,
+31,NInd203_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9902,0.8178,16
+32,NInd203_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2188,0.87,8
+33,NInd205_M_U,asli,Kirim biasa,asli,asli,1,1.3343,0.9151,0
+34,NInd205_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.1053,0.8903,0
+35,NInd205_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0728,0.8849,0
+36,NInd205_M_U,asli,MP3 32 kbps,asli,asli,1,1.6656,0.9471,0
+37,NInd205_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8255,0.9686,0
+38,NInd205_M_U,asli,Seluler 2G,asli,asli,1,0.9315,0.8786,0
+39,NInd205_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7163,0.8304,0
+40,NInd205_M_U,asli,Awal terpotong,asli,asli,1,1.3177,0.9038,0
+41,NInd205_M_U,asli,Pembersih derau,asli,asli,1,1.6461,0.8982,0
+42,NInd205_M_U,asli,Kecepatan -3%,asli,asli,1,1.3371,0.9153,0
+43,NInd205_M_U,asli,Kecepatan +3%,asli,asli,1,1.3206,0.9161,0
+44,NInd205_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3072,0.0,
+45,NInd205_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4938,0.0,
+46,NInd205_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3027,0.5185,
+47,NInd205_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0534,0.8305,15
+48,NInd205_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3195,0.8742,7
+49,NInd207_F_S,asli,Kirim biasa,asli,asli,1,1.3859,0.9124,0
+50,NInd207_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.1719,0.8905,0
+51,NInd207_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.1084,0.8818,0
+52,NInd207_F_S,asli,MP3 32 kbps,asli,asli,1,1.6321,0.9416,0
+53,NInd207_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7794,0.9662,0
+54,NInd207_F_S,asli,Seluler 2G,asli,asli,1,0.9877,0.8619,0
+55,NInd207_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6509,0.7952,4
+56,NInd207_F_S,asli,Awal terpotong,asli,asli,1,1.3258,0.9048,0
+57,NInd207_F_S,asli,Pembersih derau,asli,asli,1,1.4855,0.9074,0
+58,NInd207_F_S,asli,Kecepatan -3%,asli,asli,1,1.3889,0.9147,0
+59,NInd207_F_S,asli,Kecepatan +3%,asli,asli,1,1.3819,0.9107,0
+60,NInd207_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3619,0.0,
+61,NInd207_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4387,0.0,
+62,NInd207_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3384,0.527,
+63,NInd207_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0973,0.8303,15
+64,NInd207_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3655,0.8688,7
+65,NInd209_M_U,asli,Kirim biasa,asli,asli,1,1.2299,0.9257,0
+66,NInd209_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0102,0.8998,0
+67,NInd209_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.053,0.8979,0
+68,NInd209_M_U,asli,MP3 32 kbps,asli,asli,1,1.6653,0.9589,0
+69,NInd209_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8452,0.9833,0
+70,NInd209_M_U,asli,Seluler 2G,asli,asli,1,0.9368,0.9074,0
+71,NInd209_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7484,0.8502,0
+72,NInd209_M_U,asli,Awal terpotong,asli,asli,1,1.2189,0.9086,0
+73,NInd209_M_U,asli,Pembersih derau,asli,asli,1,1.564,0.8999,0
+74,NInd209_M_U,asli,Kecepatan -3%,asli,asli,1,1.2395,0.9254,0
+75,NInd209_M_U,asli,Kecepatan +3%,asli,asli,1,1.238,0.9222,0
+76,NInd209_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2074,0.0,
+77,NInd209_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.509,0.5199,
+78,NInd209_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2691,0.5248,
+79,NInd209_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9979,0.845,15
+80,NInd209_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2557,0.8859,7
+81,NInd211_F_U,asli,Kirim biasa,asli,asli,1,1.3002,0.9092,0
+82,NInd211_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0465,0.8891,0
+83,NInd211_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0524,0.8804,0
+84,NInd211_F_U,asli,MP3 32 kbps,asli,asli,1,1.6272,0.9513,0
+85,NInd211_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7131,0.9579,0
+86,NInd211_F_U,asli,Seluler 2G,asli,asli,1,0.9016,0.8627,0
+87,NInd211_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6236,0.7993,0
+88,NInd211_F_U,asli,Awal terpotong,asli,asli,1,1.2531,0.898,0
+89,NInd211_F_U,asli,Pembersih derau,asli,asli,1,1.4778,0.907,0
+90,NInd211_F_U,asli,Kecepatan -3%,asli,asli,1,1.3272,0.9128,0
+91,NInd211_F_U,asli,Kecepatan +3%,asli,asli,1,1.2558,0.9138,0
+92,NInd211_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3431,0.0,
+93,NInd211_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3576,0.0,
+94,NInd211_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3624,0.5227,
+95,NInd211_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.099,0.819,15
+96,NInd211_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2757,0.8676,7
+97,NInd213_M_B,asli,Kirim biasa,asli,asli,1,1.2436,0.9062,0
+98,NInd213_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0111,0.8742,0
+99,NInd213_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9791,0.8684,0
+100,NInd213_M_B,asli,MP3 32 kbps,asli,asli,1,1.6014,0.9481,0
+101,NInd213_M_B,asli,Telepon kabel G.711,asli,asli,1,1.7301,0.9686,0
+102,NInd213_M_B,asli,Seluler 2G,asli,asli,1,0.903,0.878,0
+103,NInd213_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.5953,0.8167,0
+104,NInd213_M_B,asli,Awal terpotong,asli,asli,1,1.2105,0.8915,0
+105,NInd213_M_B,asli,Pembersih derau,asli,asli,1,1.481,0.8943,0
+106,NInd213_M_B,asli,Kecepatan -3%,asli,asli,1,1.2265,0.9075,0
+107,NInd213_M_B,asli,Kecepatan +3%,asli,asli,1,1.2037,0.9075,0
+108,NInd213_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2399,0.0,
+109,NInd213_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4201,0.0,
+110,NInd213_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2523,0.5228,
+111,NInd213_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9299,0.8209,15
+112,NInd213_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2229,0.8702,7
+113,NInd215_M_B,asli,Kirim biasa,asli,asli,1,1.1887,0.9161,0
+114,NInd215_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9279,0.8899,0
+115,NInd215_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9902,0.8893,0
+116,NInd215_M_B,asli,MP3 32 kbps,asli,asli,1,1.6334,0.9491,0
+117,NInd215_M_B,asli,Telepon kabel G.711,asli,asli,1,1.7793,0.975,0
+118,NInd215_M_B,asli,Seluler 2G,asli,asli,1,0.8373,0.8937,0
+119,NInd215_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6306,0.8356,0
+120,NInd215_M_B,asli,Awal terpotong,asli,asli,1,1.2349,0.9,0
+121,NInd215_M_B,asli,Pembersih derau,asli,asli,1,1.5738,0.8935,0
+122,NInd215_M_B,asli,Kecepatan -3%,asli,asli,1,1.2276,0.9176,0
+123,NInd215_M_B,asli,Kecepatan +3%,asli,asli,1,1.205,0.9132,0
+124,NInd215_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2369,0.0,
+125,NInd215_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4603,0.0,
+126,NInd215_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.174,0.5147,
+127,NInd215_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9513,0.8349,14
+128,NInd215_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2241,0.8712,7
+129,NInd217_M_B,asli,Kirim biasa,asli,asli,1,1.2311,0.8979,0
+130,NInd217_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9754,0.8623,0
+131,NInd217_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9913,0.8611,0
+132,NInd217_M_B,asli,MP3 32 kbps,asli,asli,1,1.6066,0.942,0
+133,NInd217_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8482,0.9773,0
+134,NInd217_M_B,asli,Seluler 2G,asli,asli,1,0.9162,0.875,0
+135,NInd217_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7359,0.8271,0
+136,NInd217_M_B,asli,Awal terpotong,asli,asli,1,1.2247,0.8824,0
+137,NInd217_M_B,asli,Pembersih derau,asli,asli,1,1.5333,0.8875,0
+138,NInd217_M_B,asli,Kecepatan -3%,asli,asli,1,1.2642,0.9003,0
+139,NInd217_M_B,asli,Kecepatan +3%,asli,asli,1,1.2627,0.9027,0
+140,NInd217_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2838,0.0,
+141,NInd217_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3005,0.0,
+142,NInd217_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3312,0.5174,
+143,NInd217_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.993,0.8124,16
+144,NInd217_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2406,0.8555,7
+145,NInd219_M_B,asli,Kirim biasa,asli,asli,1,1.3069,0.9167,0
+146,NInd219_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.096,0.8782,0
+147,NInd219_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.1022,0.8879,0
+148,NInd219_M_B,asli,MP3 32 kbps,asli,asli,1,1.6456,0.9475,0
+149,NInd219_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8256,0.9783,0
+150,NInd219_M_B,asli,Seluler 2G,asli,asli,1,1.0348,0.8983,0
+151,NInd219_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.8072,0.8537,0
+152,NInd219_M_B,asli,Awal terpotong,asli,asli,1,1.3135,0.8976,0
+153,NInd219_M_B,asli,Pembersih derau,asli,asli,1,1.6078,0.8957,0
+154,NInd219_M_B,asli,Kecepatan -3%,asli,asli,1,1.3277,0.9134,0
+155,NInd219_M_B,asli,Kecepatan +3%,asli,asli,1,1.2889,0.9114,0
+156,NInd219_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3301,0.0,
+157,NInd219_M_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5089,0.5167,
+158,NInd219_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2606,0.5176,
+159,NInd219_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0375,0.8233,16
+160,NInd219_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.295,0.8702,7
+161,NInd221_F_S,asli,Kirim biasa,asli,asli,1,1.1962,0.9157,0
+162,NInd221_F_S,asli,Diteruskan sekali lagi,asli,asli,1,0.9756,0.8859,0
+163,NInd221_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9399,0.8855,0
+164,NInd221_F_S,asli,MP3 32 kbps,asli,asli,1,1.6686,0.9513,0
+165,NInd221_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7933,0.9746,0
+166,NInd221_F_S,asli,Seluler 2G,asli,asli,1,0.9716,0.8788,0
+167,NInd221_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6838,0.842,0
+168,NInd221_F_S,asli,Awal terpotong,asli,asli,1,1.1727,0.8951,0
+169,NInd221_F_S,asli,Pembersih derau,asli,asli,1,1.5113,0.9051,0
+170,NInd221_F_S,asli,Kecepatan -3%,asli,asli,1,1.2041,0.9096,0
+171,NInd221_F_S,asli,Kecepatan +3%,asli,asli,1,1.1675,0.9144,0
+172,NInd221_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1839,0.0,
+173,NInd221_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3175,0.0,
+174,NInd221_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2721,0.5269,
+175,NInd221_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9149,0.8428,15
+176,NInd221_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2228,0.8746,7
+177,NInd223_F_S,asli,Kirim biasa,asli,asli,1,1.2393,0.9167,0
+178,NInd223_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0328,0.8967,0
+179,NInd223_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0032,0.8965,0
+180,NInd223_F_S,asli,MP3 32 kbps,asli,asli,1,1.6959,0.9503,0
+181,NInd223_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7366,0.975,0
+182,NInd223_F_S,asli,Seluler 2G,asli,asli,1,0.8897,0.8756,0
+183,NInd223_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7298,0.8512,0
+184,NInd223_F_S,asli,Awal terpotong,asli,asli,1,1.2463,0.8985,0
+185,NInd223_F_S,asli,Pembersih derau,asli,asli,1,1.6207,0.9088,0
+186,NInd223_F_S,asli,Kecepatan -3%,asli,asli,1,1.2491,0.9224,0
+187,NInd223_F_S,asli,Kecepatan +3%,asli,asli,1,1.205,0.9129,0
+188,NInd223_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.18,0.0,
+189,NInd223_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3608,0.0,
+190,NInd223_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1972,0.5208,
+191,NInd223_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9229,0.8341,15
+192,NInd223_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2019,0.8744,8
+193,NInd225_M_J,asli,Kirim biasa,asli,asli,1,1.2908,0.9221,0
+194,NInd225_M_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0499,0.8907,0
+195,NInd225_M_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0222,0.8877,0
+196,NInd225_M_J,asli,MP3 32 kbps,asli,asli,1,1.5813,0.9491,0
+197,NInd225_M_J,asli,Telepon kabel G.711,asli,asli,1,1.7437,0.971,0
+198,NInd225_M_J,asli,Seluler 2G,asli,asli,1,0.8577,0.8826,0
+199,NInd225_M_J,asli,Derau ruangan 20 dB,asli,asli,1,0.7268,0.8341,0
+200,NInd225_M_J,asli,Awal terpotong,asli,asli,1,1.2323,0.9062,0
+201,NInd225_M_J,asli,Pembersih derau,asli,asli,1,1.3518,0.8958,0
+202,NInd225_M_J,asli,Kecepatan -3%,asli,asli,1,1.2801,0.9179,0
+203,NInd225_M_J,asli,Kecepatan +3%,asli,asli,1,1.2067,0.9198,0
+204,NInd225_M_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2853,0.0,
+205,NInd225_M_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4152,0.0,
+206,NInd225_M_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2649,0.5206,
+207,NInd225_M_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0099,0.8331,15
+208,NInd225_M_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2885,0.8772,7
+209,NInd227_M_B,asli,Kirim biasa,asli,asli,1,1.3482,0.9243,0
+210,NInd227_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.1439,0.9006,0
+211,NInd227_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.1339,0.8953,0
+212,NInd227_M_B,asli,MP3 32 kbps,asli,asli,1,1.6938,0.9559,0
+213,NInd227_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8193,0.9769,0
+214,NInd227_M_B,asli,Seluler 2G,asli,asli,1,0.9435,0.8961,0
+215,NInd227_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.775,0.8362,0
+216,NInd227_M_B,asli,Awal terpotong,asli,asli,1,1.3389,0.9055,0
+217,NInd227_M_B,asli,Pembersih derau,asli,asli,1,1.6343,0.9044,0
+218,NInd227_M_B,asli,Kecepatan -3%,asli,asli,1,1.3585,0.9233,0
+219,NInd227_M_B,asli,Kecepatan +3%,asli,asli,1,1.3743,0.9199,0
+220,NInd227_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.342,0.0,
+221,NInd227_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4281,0.0,
+222,NInd227_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.312,0.5211,
+223,NInd227_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1097,0.8323,16
+224,NInd227_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3218,0.8774,8
+225,NInd229_M_B,asli,Kirim biasa,asli,asli,1,1.3168,0.8967,0
+226,NInd229_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0591,0.8661,0
+227,NInd229_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0663,0.8631,0
+228,NInd229_M_B,asli,MP3 32 kbps,asli,asli,1,1.6763,0.9376,0
+229,NInd229_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8387,0.9688,0
+230,NInd229_M_B,asli,Seluler 2G,asli,asli,1,0.9175,0.8764,0
+231,NInd229_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6449,0.8015,2
+232,NInd229_M_B,asli,Awal terpotong,asli,asli,1,1.2967,0.8829,0
+233,NInd229_M_B,asli,Pembersih derau,asli,asli,1,1.5966,0.8896,0
+234,NInd229_M_B,asli,Kecepatan -3%,asli,asli,1,1.3069,0.8948,0
+235,NInd229_M_B,asli,Kecepatan +3%,asli,asli,1,1.3089,0.894,0
+236,NInd229_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2365,0.0,
+237,NInd229_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4899,0.0,
+238,NInd229_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3519,0.5203,
+239,NInd229_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0332,0.8162,15
+240,NInd229_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2685,0.8512,8
+241,NInd231_F_S,asli,Kirim biasa,asli,asli,1,1.1956,0.9143,0
+242,NInd231_F_S,asli,Diteruskan sekali lagi,asli,asli,1,0.9144,0.8901,0
+243,NInd231_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9063,0.8885,0
+244,NInd231_F_S,asli,MP3 32 kbps,asli,asli,1,1.7325,0.9541,0
+245,NInd231_F_S,asli,Telepon kabel G.711,asli,asli,1,1.855,0.9732,0
+246,NInd231_F_S,asli,Seluler 2G,asli,asli,1,0.8909,0.8806,0
+247,NInd231_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6538,0.8371,0
+248,NInd231_F_S,asli,Awal terpotong,asli,asli,1,1.1766,0.8997,0
+249,NInd231_F_S,asli,Pembersih derau,asli,asli,1,1.6409,0.9089,0
+250,NInd231_F_S,asli,Kecepatan -3%,asli,asli,1,1.2026,0.9095,0
+251,NInd231_F_S,asli,Kecepatan +3%,asli,asli,1,1.1986,0.9099,0
+252,NInd231_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2305,0.0,
+253,NInd231_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6008,0.5168,
+254,NInd231_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2268,0.5231,
+255,NInd231_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9252,0.8398,15
+256,NInd231_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2042,0.8724,8
+257,NInd233_M_U,asli,Kirim biasa,asli,asli,1,1.3378,0.9032,0
+258,NInd233_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0695,0.8728,0
+259,NInd233_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0741,0.8665,0
+260,NInd233_M_U,asli,MP3 32 kbps,asli,asli,1,1.5964,0.94,0
+261,NInd233_M_U,asli,Telepon kabel G.711,asli,asli,1,1.7665,0.9706,0
+262,NInd233_M_U,asli,Seluler 2G,asli,asli,1,0.8973,0.8845,0
+263,NInd233_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7142,0.8166,1
+264,NInd233_M_U,asli,Awal terpotong,asli,asli,1,1.2869,0.8835,0
+265,NInd233_M_U,asli,Pembersih derau,asli,asli,1,1.4192,0.89,0
+266,NInd233_M_U,asli,Kecepatan -3%,asli,asli,1,1.3438,0.9047,0
+267,NInd233_M_U,asli,Kecepatan +3%,asli,asli,1,1.2971,0.9072,0
+268,NInd233_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1527,0.0,
+269,NInd233_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.395,0.0,
+270,NInd233_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.334,0.5253,
+271,NInd233_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0341,0.8162,16
+272,NInd233_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3461,0.8629,8
+273,NInd235_F_J,asli,Kirim biasa,asli,asli,1,1.2552,0.907,0
+274,NInd235_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0064,0.8772,0
+275,NInd235_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.9933,0.8748,0
+276,NInd235_F_J,asli,MP3 32 kbps,asli,asli,1,1.6767,0.9477,0
+277,NInd235_F_J,asli,Telepon kabel G.711,asli,asli,1,1.7282,0.9612,0
+278,NInd235_F_J,asli,Seluler 2G,asli,asli,1,0.8986,0.8595,0
+279,NInd235_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6722,0.8058,0
+280,NInd235_F_J,asli,Awal terpotong,asli,asli,1,1.2277,0.8918,0
+281,NInd235_F_J,asli,Pembersih derau,asli,asli,1,1.5046,0.9047,0
+282,NInd235_F_J,asli,Kecepatan -3%,asli,asli,1,1.2376,0.9008,0
+283,NInd235_F_J,asli,Kecepatan +3%,asli,asli,1,1.1934,0.903,0
+284,NInd235_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2183,0.0,
+285,NInd235_F_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4891,0.0,
+286,NInd235_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2959,0.5197,
+287,NInd235_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9926,0.8241,15
+288,NInd235_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2348,0.8692,7
+289,NInd237_F_U,asli,Kirim biasa,asli,asli,1,1.2175,0.9159,0
+290,NInd237_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.99,0.8903,0
+291,NInd237_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9265,0.8863,0
+292,NInd237_F_U,asli,MP3 32 kbps,asli,asli,1,1.6612,0.9489,0
+293,NInd237_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7875,0.9752,0
+294,NInd237_F_U,asli,Seluler 2G,asli,asli,1,0.833,0.8635,0
+295,NInd237_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6523,0.8321,0
+296,NInd237_F_U,asli,Awal terpotong,asli,asli,1,1.1949,0.8957,0
+297,NInd237_F_U,asli,Pembersih derau,asli,asli,1,1.5803,0.9026,0
+298,NInd237_F_U,asli,Kecepatan -3%,asli,asli,1,1.1986,0.9113,0
+299,NInd237_F_U,asli,Kecepatan +3%,asli,asli,1,1.1864,0.9111,0
+300,NInd237_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1942,0.0,
+301,NInd237_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4441,0.0,
+302,NInd237_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1917,0.5288,
+303,NInd237_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9362,0.8281,15
+304,NInd237_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1636,0.8784,7
+305,NInd239_M_J,asli,Kirim biasa,asli,asli,1,1.2249,0.906,0
+306,NInd239_M_J,asli,Diteruskan sekali lagi,asli,asli,1,0.9648,0.8796,0
+307,NInd239_M_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0171,0.8655,0
+308,NInd239_M_J,asli,MP3 32 kbps,asli,asli,1,1.6168,0.9312,0
+309,NInd239_M_J,asli,Telepon kabel G.711,asli,asli,1,1.8859,0.976,0
+310,NInd239_M_J,asli,Seluler 2G,asli,asli,1,0.953,0.9004,0
+311,NInd239_M_J,asli,Derau ruangan 20 dB,asli,asli,1,0.8415,0.8432,0
+312,NInd239_M_J,asli,Awal terpotong,asli,asli,1,1.2232,0.8932,0
+313,NInd239_M_J,asli,Pembersih derau,asli,asli,1,1.4966,0.8927,0
+314,NInd239_M_J,asli,Kecepatan -3%,asli,asli,1,1.2184,0.9067,0
+315,NInd239_M_J,asli,Kecepatan +3%,asli,asli,1,1.2126,0.9022,0
+316,NInd239_M_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1634,0.0,
+317,NInd239_M_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5619,0.5125,
+318,NInd239_M_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2367,0.5206,
+319,NInd239_M_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9489,0.8215,15
+320,NInd239_M_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2327,0.8619,8
+321,NInd241_M_U,asli,Kirim biasa,asli,asli,1,1.3058,0.9147,0
+322,NInd241_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0121,0.8802,0
+323,NInd241_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0669,0.8822,0
+324,NInd241_M_U,asli,MP3 32 kbps,asli,asli,1,1.6328,0.9457,0
+325,NInd241_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8653,0.9767,0
+326,NInd241_M_U,asli,Seluler 2G,asli,asli,1,0.9492,0.8959,0
+327,NInd241_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7431,0.8404,0
+328,NInd241_M_U,asli,Awal terpotong,asli,asli,1,1.2783,0.8927,0
+329,NInd241_M_U,asli,Pembersih derau,asli,asli,1,1.5895,0.8964,0
+330,NInd241_M_U,asli,Kecepatan -3%,asli,asli,1,1.2879,0.9079,0
+331,NInd241_M_U,asli,Kecepatan +3%,asli,asli,1,1.3039,0.9135,0
+332,NInd241_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3424,0.0,
+333,NInd241_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4336,0.0,
+334,NInd241_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3629,0.5221,
+335,NInd241_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.033,0.8285,14
+336,NInd241_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3403,0.8798,7
+337,NInd243_F_S,asli,Kirim biasa,asli,asli,1,1.3204,0.9153,0
+338,NInd243_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.091,0.8849,0
+339,NInd243_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0511,0.8837,0
+340,NInd243_F_S,asli,MP3 32 kbps,asli,asli,1,1.5987,0.9384,0
+341,NInd243_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7703,0.9696,0
+342,NInd243_F_S,asli,Seluler 2G,asli,asli,1,0.8657,0.8545,0
+343,NInd243_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7528,0.8339,0
+344,NInd243_F_S,asli,Awal terpotong,asli,asli,1,1.3093,0.8998,0
+345,NInd243_F_S,asli,Pembersih derau,asli,asli,1,1.6117,0.9044,0
+346,NInd243_F_S,asli,Kecepatan -3%,asli,asli,1,1.307,0.9118,0
+347,NInd243_F_S,asli,Kecepatan +3%,asli,asli,1,1.3299,0.9092,0
+348,NInd243_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2861,0.0,
+349,NInd243_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5066,0.5222,
+350,NInd243_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2804,0.5188,
+351,NInd243_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0975,0.8329,15
+352,NInd243_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3351,0.8692,7
+353,NInd245_F_U,asli,Kirim biasa,asli,asli,1,1.1325,0.9169,0
+354,NInd245_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.8911,0.8913,0
+355,NInd245_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.8626,0.8831,0
+356,NInd245_F_U,asli,MP3 32 kbps,asli,asli,1,1.5769,0.9511,0
+357,NInd245_F_U,asli,Telepon kabel G.711,asli,asli,1,1.5659,0.964,0
+358,NInd245_F_U,asli,Seluler 2G,asli,asli,1,0.7121,0.868,0
+359,NInd245_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.5685,0.8349,0
+360,NInd245_F_U,asli,Awal terpotong,asli,asli,1,1.1046,0.9015,0
+361,NInd245_F_U,asli,Pembersih derau,asli,asli,1,1.3652,0.9048,0
+362,NInd245_F_U,asli,Kecepatan -3%,asli,asli,1,1.1607,0.9171,0
+363,NInd245_F_U,asli,Kecepatan +3%,asli,asli,1,1.1273,0.9139,0
+364,NInd245_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.0883,0.0,
+365,NInd245_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4428,0.0,
+366,NInd245_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1967,0.5191,
+367,NInd245_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8174,0.8329,15
+368,NInd245_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1008,0.8808,6
+369,NInd247_F_U,asli,Kirim biasa,asli,asli,1,1.2561,0.903,0
+370,NInd247_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9814,0.8728,0
+371,NInd247_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0136,0.869,0
+372,NInd247_F_U,asli,MP3 32 kbps,asli,asli,1,1.7142,0.9422,0
+373,NInd247_F_U,asli,Telepon kabel G.711,asli,asli,1,1.832,0.973,0
+374,NInd247_F_U,asli,Seluler 2G,asli,asli,1,0.9596,0.8746,0
+375,NInd247_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7098,0.8112,2
+376,NInd247_F_U,asli,Awal terpotong,asli,asli,1,1.2798,0.8847,0
+377,NInd247_F_U,asli,Pembersih derau,asli,asli,1,1.6473,0.9043,0
+378,NInd247_F_U,asli,Kecepatan -3%,asli,asli,1,1.3078,0.9049,0
+379,NInd247_F_U,asli,Kecepatan +3%,asli,asli,1,1.2317,0.9043,0
+380,NInd247_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3558,0.0,
+381,NInd247_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5845,0.5171,
+382,NInd247_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2765,0.522,
+383,NInd247_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0818,0.8186,16
+384,NInd247_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2891,0.8647,7
+385,NInd249_F_U,asli,Kirim biasa,asli,asli,1,1.3739,0.9143,0
+386,NInd249_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.1766,0.8873,0
+387,NInd249_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.1543,0.881,0
+388,NInd249_F_U,asli,MP3 32 kbps,asli,asli,1,1.7428,0.9487,0
+389,NInd249_F_U,asli,Telepon kabel G.711,asli,asli,1,1.8897,0.9734,0
+390,NInd249_F_U,asli,Seluler 2G,asli,asli,1,1.0746,0.8734,0
+391,NInd249_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.829,0.8351,0
+392,NInd249_F_U,asli,Awal terpotong,asli,asli,1,1.3704,0.8989,0
+393,NInd249_F_U,asli,Pembersih derau,asli,asli,1,1.76,0.9048,0
+394,NInd249_F_U,asli,Kecepatan -3%,asli,asli,1,1.3814,0.9123,0
+395,NInd249_F_U,asli,Kecepatan +3%,asli,asli,1,1.3653,0.9083,0
+396,NInd249_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3472,0.0,
+397,NInd249_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5325,0.5261,
+398,NInd249_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.279,0.5223,
+399,NInd249_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0475,0.8307,16
+400,NInd249_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.4015,0.8686,8
+401,NInd251_F_S,asli,Kirim biasa,asli,asli,1,1.3406,0.9044,0
+402,NInd251_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0922,0.8708,0
+403,NInd251_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0785,0.8613,0
+404,NInd251_F_S,asli,MP3 32 kbps,asli,asli,1,1.7432,0.9493,0
+405,NInd251_F_S,asli,Telepon kabel G.711,asli,asli,1,1.783,0.9672,0
+406,NInd251_F_S,asli,Seluler 2G,asli,asli,1,1.0156,0.8724,0
+407,NInd251_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7178,0.8017,4
+408,NInd251_F_S,asli,Awal terpotong,asli,asli,1,1.3299,0.8883,0
+409,NInd251_F_S,asli,Pembersih derau,asli,asli,1,1.6312,0.9103,0
+410,NInd251_F_S,asli,Kecepatan -3%,asli,asli,1,1.3209,0.9005,0
+411,NInd251_F_S,asli,Kecepatan +3%,asli,asli,1,1.3322,0.9007,0
+412,NInd251_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3553,0.0,
+413,NInd251_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4629,0.0,
+414,NInd251_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3082,0.5226,
+415,NInd251_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.178,0.8166,15
+416,NInd251_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3396,0.8617,7
+417,NInd253_F_U,asli,Kirim biasa,asli,asli,1,1.2347,0.9116,0
+418,NInd253_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9946,0.8883,0
+419,NInd253_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0006,0.8808,0
+420,NInd253_F_U,asli,MP3 32 kbps,asli,asli,1,1.7309,0.9499,0
+421,NInd253_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7754,0.9744,0
+422,NInd253_F_U,asli,Seluler 2G,asli,asli,1,1.0105,0.8816,0
+423,NInd253_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8186,0.8408,0
+424,NInd253_F_U,asli,Awal terpotong,asli,asli,1,1.2509,0.8946,0
+425,NInd253_F_U,asli,Pembersih derau,asli,asli,1,1.6194,0.907,0
+426,NInd253_F_U,asli,Kecepatan -3%,asli,asli,1,1.2369,0.9116,0
+427,NInd253_F_U,asli,Kecepatan +3%,asli,asli,1,1.2172,0.911,0
+428,NInd253_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2447,0.0,
+429,NInd253_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4868,0.0,
+430,NInd253_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2273,0.5215,
+431,NInd253_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.071,0.8341,15
+432,NInd253_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2404,0.8726,8
+433,NInd255_M_J,asli,Kirim biasa,asli,asli,1,1.3323,0.8877,0
+434,NInd255_M_J,asli,Diteruskan sekali lagi,asli,asli,1,1.1025,0.8563,0
+435,NInd255_M_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.121,0.8494,0
+436,NInd255_M_J,asli,MP3 32 kbps,asli,asli,1,1.6393,0.9334,0
+437,NInd255_M_J,asli,Telepon kabel G.711,asli,asli,1,1.7735,0.944,0
+438,NInd255_M_J,asli,Seluler 2G,asli,asli,1,0.9722,0.8617,0
+439,NInd255_M_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6209,0.775,3
+440,NInd255_M_J,asli,Awal terpotong,asli,asli,1,1.2769,0.8752,0
+441,NInd255_M_J,asli,Pembersih derau,asli,asli,1,1.6547,0.8734,0
+442,NInd255_M_J,asli,Kecepatan -3%,asli,asli,1,1.3611,0.8912,0
+443,NInd255_M_J,asli,Kecepatan +3%,asli,asli,1,1.3431,0.892,0
+444,NInd255_M_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2941,0.0,
+445,NInd255_M_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.556,0.5226,
+446,NInd255_M_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2849,0.522,
+447,NInd255_M_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0871,0.8114,15
+448,NInd255_M_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3383,0.8504,7
+449,NInd257_F_J,asli,Kirim biasa,asli,asli,1,1.1887,0.9082,0
+450,NInd257_F_J,asli,Diteruskan sekali lagi,asli,asli,1,0.9564,0.8772,0
+451,NInd257_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.9751,0.8822,0
+452,NInd257_F_J,asli,MP3 32 kbps,asli,asli,1,1.6692,0.9503,0
+453,NInd257_F_J,asli,Telepon kabel G.711,asli,asli,1,1.5995,0.9599,0
+454,NInd257_F_J,asli,Seluler 2G,asli,asli,1,0.8398,0.8504,0
+455,NInd257_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.5746,0.7913,0
+456,NInd257_F_J,asli,Awal terpotong,asli,asli,1,1.216,0.8923,0
+457,NInd257_F_J,asli,Pembersih derau,asli,asli,1,1.429,0.9038,0
+458,NInd257_F_J,asli,Kecepatan -3%,asli,asli,1,1.2626,0.9139,0
+459,NInd257_F_J,asli,Kecepatan +3%,asli,asli,1,1.2525,0.9075,0
+460,NInd257_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3066,0.0,
+461,NInd257_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5487,0.5144,
+462,NInd257_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2256,0.5209,
+463,NInd257_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9511,0.8178,15
+464,NInd257_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2075,0.8688,7
+465,NInd259_M_S,asli,Kirim biasa,asli,asli,1,1.271,0.9054,0
+466,NInd259_M_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0259,0.8784,0
+467,NInd259_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0443,0.8764,0
+468,NInd259_M_S,asli,MP3 32 kbps,asli,asli,1,1.6718,0.9465,0
+469,NInd259_M_S,asli,Telepon kabel G.711,asli,asli,1,1.7987,0.9652,0
+470,NInd259_M_S,asli,Seluler 2G,asli,asli,1,0.917,0.8768,0
+471,NInd259_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6773,0.8142,2
+472,NInd259_M_S,asli,Awal terpotong,asli,asli,1,1.2434,0.8955,0
+473,NInd259_M_S,asli,Pembersih derau,asli,asli,1,1.5099,0.8983,0
+474,NInd259_M_S,asli,Kecepatan -3%,asli,asli,1,1.2694,0.9084,0
+475,NInd259_M_S,asli,Kecepatan +3%,asli,asli,1,1.2368,0.9106,0
+476,NInd259_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2407,0.0,
+477,NInd259_M_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5485,0.5163,
+478,NInd259_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.307,0.522,
+479,NInd259_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0887,0.8245,16
+480,NInd259_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2657,0.8611,8
+481,NInd261_M_U,asli,Kirim biasa,asli,asli,1,1.3052,0.9064,0
+482,NInd261_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0394,0.8696,0
+483,NInd261_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0996,0.8698,0
+484,NInd261_M_U,asli,MP3 32 kbps,asli,asli,1,1.6211,0.9444,0
+485,NInd261_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8111,0.9702,0
+486,NInd261_M_U,asli,Seluler 2G,asli,asli,1,0.9478,0.8716,0
+487,NInd261_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7676,0.8339,0
+488,NInd261_M_U,asli,Awal terpotong,asli,asli,1,1.2729,0.8902,0
+489,NInd261_M_U,asli,Pembersih derau,asli,asli,1,1.5352,0.8913,0
+490,NInd261_M_U,asli,Kecepatan -3%,asli,asli,1,1.3296,0.9062,0
+491,NInd261_M_U,asli,Kecepatan +3%,asli,asli,1,1.3236,0.9026,0
+492,NInd261_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2462,0.0,
+493,NInd261_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5853,0.5201,
+494,NInd261_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3507,0.5266,
+495,NInd261_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.092,0.8277,16
+496,NInd261_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3408,0.8669,7
+497,NInd263_F_U,asli,Kirim biasa,asli,asli,1,1.1958,0.9223,0
+498,NInd263_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.947,0.8957,0
+499,NInd263_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9658,0.8929,0
+500,NInd263_F_U,asli,MP3 32 kbps,asli,asli,1,1.6235,0.9499,0
+501,NInd263_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7456,0.9767,0
+502,NInd263_F_U,asli,Seluler 2G,asli,asli,1,0.8788,0.8748,0
+503,NInd263_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6988,0.8436,0
+504,NInd263_F_U,asli,Awal terpotong,asli,asli,1,1.1809,0.9066,0
+505,NInd263_F_U,asli,Pembersih derau,asli,asli,1,1.5274,0.9044,0
+506,NInd263_F_U,asli,Kecepatan -3%,asli,asli,1,1.2232,0.9199,0
+507,NInd263_F_U,asli,Kecepatan +3%,asli,asli,1,1.2085,0.9211,0
+508,NInd263_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2363,0.0,
+509,NInd263_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5421,0.5106,
+510,NInd263_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2388,0.5223,
+511,NInd263_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9568,0.8317,16
+512,NInd263_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2183,0.8774,7
+513,NInd265_F_U,asli,Kirim biasa,asli,asli,1,1.2971,0.911,0
+514,NInd265_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0368,0.8875,0
+515,NInd265_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0963,0.8782,0
+516,NInd265_F_U,asli,MP3 32 kbps,asli,asli,1,1.7431,0.9442,0
+517,NInd265_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7964,0.9714,0
+518,NInd265_F_U,asli,Seluler 2G,asli,asli,1,0.9277,0.8732,0
+519,NInd265_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7943,0.8347,0
+520,NInd265_F_U,asli,Awal terpotong,asli,asli,1,1.327,0.8973,0
+521,NInd265_F_U,asli,Pembersih derau,asli,asli,1,1.6055,0.9085,0
+522,NInd265_F_U,asli,Kecepatan -3%,asli,asli,1,1.3165,0.9129,0
+523,NInd265_F_U,asli,Kecepatan +3%,asli,asli,1,1.2764,0.9091,0
+524,NInd265_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3253,0.0,
+525,NInd265_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5488,0.5207,
+526,NInd265_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3162,0.5209,
+527,NInd265_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0275,0.8265,16
+528,NInd265_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3182,0.8682,7
+529,NInd267_F_U,asli,Kirim biasa,asli,asli,1,1.2175,0.9239,0
+530,NInd267_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9469,0.8939,0
+531,NInd267_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.993,0.8873,0
+532,NInd267_F_U,asli,MP3 32 kbps,asli,asli,1,1.6554,0.9493,0
+533,NInd267_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7851,0.9698,0
+534,NInd267_F_U,asli,Seluler 2G,asli,asli,1,0.8886,0.8826,0
+535,NInd267_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7152,0.8356,2
+536,NInd267_F_U,asli,Awal terpotong,asli,asli,1,1.2327,0.9066,0
+537,NInd267_F_U,asli,Pembersih derau,asli,asli,1,1.5954,0.8964,0
+538,NInd267_F_U,asli,Kecepatan -3%,asli,asli,1,1.2417,0.9128,0
+539,NInd267_F_U,asli,Kecepatan +3%,asli,asli,1,1.1935,0.914,0
+540,NInd267_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2599,0.0,
+541,NInd267_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4686,0.0,
+542,NInd267_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2059,0.5215,
+543,NInd267_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9525,0.838,15
+544,NInd267_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2102,0.8853,6
+545,NInd269_F_U,asli,Kirim biasa,asli,asli,1,1.3383,0.9247,0
+546,NInd269_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0995,0.8998,0
+547,NInd269_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.1978,0.8933,0
+548,NInd269_F_U,asli,MP3 32 kbps,asli,asli,1,1.7148,0.9519,0
+549,NInd269_F_U,asli,Telepon kabel G.711,asli,asli,1,1.8635,0.9767,0
+550,NInd269_F_U,asli,Seluler 2G,asli,asli,1,1.1132,0.8796,0
+551,NInd269_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8692,0.8559,0
+552,NInd269_F_U,asli,Awal terpotong,asli,asli,1,1.3319,0.9057,0
+553,NInd269_F_U,asli,Pembersih derau,asli,asli,1,1.6687,0.9143,0
+554,NInd269_F_U,asli,Kecepatan -3%,asli,asli,1,1.3619,0.9192,0
+555,NInd269_F_U,asli,Kecepatan +3%,asli,asli,1,1.3336,0.9143,0
+556,NInd269_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3669,0.0,
+557,NInd269_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3584,0.0,
+558,NInd269_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3487,0.527,
+559,NInd269_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1941,0.8394,14
+560,NInd269_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3716,0.8847,6
+561,NInd271_F_U,asli,Kirim biasa,asli,asli,1,1.254,0.908,0
+562,NInd271_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.973,0.8736,0
+563,NInd271_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9778,0.8706,0
+564,NInd271_F_U,asli,MP3 32 kbps,asli,asli,1,1.5925,0.9467,0
+565,NInd271_F_U,asli,Telepon kabel G.711,asli,asli,1,1.8072,0.9658,0
+566,NInd271_F_U,asli,Seluler 2G,asli,asli,1,0.8361,0.8639,0
+567,NInd271_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6603,0.8117,3
+568,NInd271_F_U,asli,Awal terpotong,asli,asli,1,1.2084,0.8923,0
+569,NInd271_F_U,asli,Pembersih derau,asli,asli,1,1.487,0.9082,0
+570,NInd271_F_U,asli,Kecepatan -3%,asli,asli,1,1.2021,0.9087,0
+571,NInd271_F_U,asli,Kecepatan +3%,asli,asli,1,1.1798,0.9032,0
+572,NInd271_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2646,0.0,
+573,NInd271_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3565,0.0,
+574,NInd271_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2395,0.52,
+575,NInd271_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9492,0.8287,16
+576,NInd271_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2651,0.8657,7
+577,NInd273_M_U,asli,Kirim biasa,asli,asli,1,1.2688,0.9171,0
+578,NInd273_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0546,0.8869,0
+579,NInd273_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0614,0.8804,0
+580,NInd273_M_U,asli,MP3 32 kbps,asli,asli,1,1.5212,0.9448,0
+581,NInd273_M_U,asli,Telepon kabel G.711,asli,asli,1,1.7468,0.9779,0
+582,NInd273_M_U,asli,Seluler 2G,asli,asli,1,0.9941,0.8901,0
+583,NInd273_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7813,0.8494,0
+584,NInd273_M_U,asli,Awal terpotong,asli,asli,1,1.2984,0.895,0
+585,NInd273_M_U,asli,Pembersih derau,asli,asli,1,1.3736,0.8977,0
+586,NInd273_M_U,asli,Kecepatan -3%,asli,asli,1,1.2991,0.9173,0
+587,NInd273_M_U,asli,Kecepatan +3%,asli,asli,1,1.2692,0.9111,0
+588,NInd273_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2011,0.0,
+589,NInd273_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5629,0.515,
+590,NInd273_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3033,0.5274,
+591,NInd273_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0527,0.8295,16
+592,NInd273_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2601,0.8702,8
+593,NInd275_M_U,asli,Kirim biasa,asli,asli,1,1.248,0.8971,0
+594,NInd275_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9955,0.8559,0
+595,NInd275_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9908,0.8579,0
+596,NInd275_M_U,asli,MP3 32 kbps,asli,asli,1,1.5863,0.9334,0
+597,NInd275_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8401,0.9783,0
+598,NInd275_M_U,asli,Seluler 2G,asli,asli,1,0.8744,0.8837,0
+599,NInd275_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6772,0.8186,0
+600,NInd275_M_U,asli,Awal terpotong,asli,asli,1,1.2438,0.8709,0
+601,NInd275_M_U,asli,Pembersih derau,asli,asli,1,1.6193,0.8802,0
+602,NInd275_M_U,asli,Kecepatan -3%,asli,asli,1,1.2611,0.8976,0
+603,NInd275_M_U,asli,Kecepatan +3%,asli,asli,1,1.2448,0.8921,0
+604,NInd275_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1744,0.0,
+605,NInd275_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.529,0.5153,
+606,NInd275_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.297,0.5158,
+607,NInd275_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.925,0.8152,15
+608,NInd275_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2505,0.8563,8
+609,NInd277_M_B,asli,Kirim biasa,asli,asli,1,1.2535,0.8782,0
+610,NInd277_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.979,0.8458,0
+611,NInd277_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9442,0.842,0
+612,NInd277_M_B,asli,MP3 32 kbps,asli,asli,1,1.6487,0.9285,0
+613,NInd277_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8599,0.9662,0
+614,NInd277_M_B,asli,Seluler 2G,asli,asli,1,0.8773,0.8631,0
+615,NInd277_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.659,0.784,3
+616,NInd277_M_B,asli,Awal terpotong,asli,asli,1,1.2087,0.8609,0
+617,NInd277_M_B,asli,Pembersih derau,asli,asli,1,1.6569,0.8904,0
+618,NInd277_M_B,asli,Kecepatan -3%,asli,asli,1,1.1986,0.88,0
+619,NInd277_M_B,asli,Kecepatan +3%,asli,asli,1,1.2113,0.8748,0
+620,NInd277_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1734,0.0,
+621,NInd277_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3888,0.0,
+622,NInd277_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2548,0.5212,
+623,NInd277_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9566,0.7933,17
+624,NInd277_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2455,0.8426,8
+625,NInd279_M_U,asli,Kirim biasa,asli,asli,1,1.3667,0.9143,0
+626,NInd279_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.1309,0.88,0
+627,NInd279_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.121,0.8744,0
+628,NInd279_M_U,asli,MP3 32 kbps,asli,asli,1,1.6667,0.9501,0
+629,NInd279_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8361,0.9762,0
+630,NInd279_M_U,asli,Seluler 2G,asli,asli,1,1.0151,0.8863,0
+631,NInd279_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7126,0.8244,0
+632,NInd279_M_U,asli,Awal terpotong,asli,asli,1,1.3144,0.8995,0
+633,NInd279_M_U,asli,Pembersih derau,asli,asli,1,1.7271,0.8948,0
+634,NInd279_M_U,asli,Kecepatan -3%,asli,asli,1,1.3328,0.9153,0
+635,NInd279_M_U,asli,Kecepatan +3%,asli,asli,1,1.3559,0.9185,0
+636,NInd279_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2786,0.0,
+637,NInd279_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4284,0.0,
+638,NInd279_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3439,0.5202,
+639,NInd279_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1344,0.8289,15
+640,NInd279_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3338,0.8744,7
+641,NInd281_M_U,asli,Kirim biasa,asli,asli,1,1.2542,0.9032,0
+642,NInd281_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9815,0.8708,0
+643,NInd281_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9923,0.8631,0
+644,NInd281_M_U,asli,MP3 32 kbps,asli,asli,1,1.6574,0.9422,0
+645,NInd281_M_U,asli,Telepon kabel G.711,asli,asli,1,1.867,0.9748,0
+646,NInd281_M_U,asli,Seluler 2G,asli,asli,1,1.0226,0.8909,0
+647,NInd281_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.5983,0.808,1
+648,NInd281_M_U,asli,Awal terpotong,asli,asli,1,1.2465,0.8846,0
+649,NInd281_M_U,asli,Pembersih derau,asli,asli,1,1.6764,0.8925,0
+650,NInd281_M_U,asli,Kecepatan -3%,asli,asli,1,1.2805,0.8947,0
+651,NInd281_M_U,asli,Kecepatan +3%,asli,asli,1,1.2692,0.8981,0
+652,NInd281_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.313,0.0,
+653,NInd281_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4443,0.0,
+654,NInd281_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2424,0.5213,
+655,NInd281_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0004,0.8233,15
+656,NInd281_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.291,0.8661,8
+657,NInd283_F_S,asli,Kirim biasa,asli,asli,1,1.26,0.9249,0
+658,NInd283_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0262,0.901,0
+659,NInd283_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9878,0.8935,0
+660,NInd283_F_S,asli,MP3 32 kbps,asli,asli,1,1.6564,0.9547,0
+661,NInd283_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7746,0.9827,0
+662,NInd283_F_S,asli,Seluler 2G,asli,asli,1,0.9067,0.8859,0
+663,NInd283_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7378,0.8557,0
+664,NInd283_F_S,asli,Awal terpotong,asli,asli,1,1.2301,0.908,0
+665,NInd283_F_S,asli,Pembersih derau,asli,asli,1,1.5558,0.908,0
+666,NInd283_F_S,asli,Kecepatan -3%,asli,asli,1,1.262,0.924,0
+667,NInd283_F_S,asli,Kecepatan +3%,asli,asli,1,1.2404,0.9206,0
+668,NInd283_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3064,0.0,
+669,NInd283_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4729,0.0,
+670,NInd283_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2859,0.522,
+671,NInd283_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0553,0.8462,15
+672,NInd283_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2318,0.8816,7
+673,NInd285_M_U,asli,Kirim biasa,asli,asli,1,1.3066,0.9024,0
+674,NInd285_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0589,0.8706,0
+675,NInd285_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.085,0.8611,0
+676,NInd285_M_U,asli,MP3 32 kbps,asli,asli,1,1.6293,0.9414,0
+677,NInd285_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8072,0.973,0
+678,NInd285_M_U,asli,Seluler 2G,asli,asli,1,0.9486,0.8714,0
+679,NInd285_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7454,0.8221,0
+680,NInd285_M_U,asli,Awal terpotong,asli,asli,1,1.2347,0.8842,0
+681,NInd285_M_U,asli,Pembersih derau,asli,asli,1,1.5342,0.8879,0
+682,NInd285_M_U,asli,Kecepatan -3%,asli,asli,1,1.2961,0.9058,0
+683,NInd285_M_U,asli,Kecepatan +3%,asli,asli,1,1.3003,0.9014,0
+684,NInd285_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1736,0.0,
+685,NInd285_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.2286,0.0,
+686,NInd285_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.243,0.517,
+687,NInd285_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0757,0.8168,15
+688,NInd285_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3153,0.8631,8
+689,NInd287_F_U,asli,Kirim biasa,asli,asli,1,1.2969,0.9064,0
+690,NInd287_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0354,0.873,0
+691,NInd287_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0225,0.8732,0
+692,NInd287_F_U,asli,MP3 32 kbps,asli,asli,1,1.6297,0.9469,0
+693,NInd287_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7668,0.9656,0
+694,NInd287_F_U,asli,Seluler 2G,asli,asli,1,0.9002,0.8871,0
+695,NInd287_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6397,0.8118,4
+696,NInd287_F_U,asli,Awal terpotong,asli,asli,1,1.2198,0.8945,0
+697,NInd287_F_U,asli,Pembersih derau,asli,asli,1,1.4496,0.893,0
+698,NInd287_F_U,asli,Kecepatan -3%,asli,asli,1,1.256,0.9053,0
+699,NInd287_F_U,asli,Kecepatan +3%,asli,asli,1,1.2396,0.9116,0
+700,NInd287_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.257,0.0,
+701,NInd287_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4982,0.0,
+702,NInd287_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2718,0.5171,
+703,NInd287_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9893,0.8227,16
+704,NInd287_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2672,0.8651,8
+705,NInd289_F_J,asli,Kirim biasa,asli,asli,1,1.2259,0.9177,0
+706,NInd289_F_J,asli,Diteruskan sekali lagi,asli,asli,1,0.9796,0.8895,0
+707,NInd289_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.9772,0.8863,0
+708,NInd289_F_J,asli,MP3 32 kbps,asli,asli,1,1.6904,0.9523,0
+709,NInd289_F_J,asli,Telepon kabel G.711,asli,asli,1,1.8092,0.9678,0
+710,NInd289_F_J,asli,Seluler 2G,asli,asli,1,0.9119,0.8784,0
+711,NInd289_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6776,0.8307,0
+712,NInd289_F_J,asli,Awal terpotong,asli,asli,1,1.2448,0.9,0
+713,NInd289_F_J,asli,Pembersih derau,asli,asli,1,1.5838,0.9014,0
+714,NInd289_F_J,asli,Kecepatan -3%,asli,asli,1,1.2101,0.915,0
+715,NInd289_F_J,asli,Kecepatan +3%,asli,asli,1,1.2266,0.9197,0
+716,NInd289_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2096,0.0,
+717,NInd289_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5106,0.5194,
+718,NInd289_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2788,0.5286,
+719,NInd289_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9039,0.8299,15
+720,NInd289_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2166,0.8782,7
+721,NInd291_M_U,asli,Kirim biasa,asli,asli,1,1.3373,0.9082,0
+722,NInd291_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0592,0.8742,0
+723,NInd291_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.1285,0.8667,0
+724,NInd291_M_U,asli,MP3 32 kbps,asli,asli,1,1.6422,0.9342,0
+725,NInd291_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8562,0.9769,0
+726,NInd291_M_U,asli,Seluler 2G,asli,asli,1,0.9587,0.8869,0
+727,NInd291_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8052,0.8468,0
+728,NInd291_M_U,asli,Awal terpotong,asli,asli,1,1.2708,0.8862,0
+729,NInd291_M_U,asli,Pembersih derau,asli,asli,1,1.5278,0.8909,0
+730,NInd291_M_U,asli,Kecepatan -3%,asli,asli,1,1.3269,0.9029,0
+731,NInd291_M_U,asli,Kecepatan +3%,asli,asli,1,1.333,0.9076,0
+732,NInd291_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2552,0.0,
+733,NInd291_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5643,0.5179,
+734,NInd291_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.4059,0.5204,
+735,NInd291_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1269,0.8311,15
+736,NInd291_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3412,0.8623,8
+737,NInd293_F_J,asli,Kirim biasa,asli,asli,1,1.3375,0.8903,0
+738,NInd293_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.083,0.8619,0
+739,NInd293_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0828,0.8482,0
+740,NInd293_F_J,asli,MP3 32 kbps,asli,asli,1,1.6028,0.9356,0
+741,NInd293_F_J,asli,Telepon kabel G.711,asli,asli,1,1.6877,0.9436,0
+742,NInd293_F_J,asli,Seluler 2G,asli,asli,1,0.8629,0.8525,0
+743,NInd293_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.5661,0.7828,3
+744,NInd293_F_J,asli,Awal terpotong,asli,asli,1,1.1938,0.867,0
+745,NInd293_F_J,asli,Pembersih derau,asli,asli,1,1.5642,0.8889,0
+746,NInd293_F_J,asli,Kecepatan -3%,asli,asli,1,1.2816,0.885,0
+747,NInd293_F_J,asli,Kecepatan +3%,asli,asli,1,1.2289,0.8872,0
+748,NInd293_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2323,0.0,
+749,NInd293_F_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4184,0.0,
+750,NInd293_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2388,0.5206,
+751,NInd293_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9938,0.8094,16
+752,NInd293_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3089,0.8543,7
+753,NInd295_F_B,asli,Kirim biasa,asli,asli,1,1.1388,0.9193,0
+754,NInd295_F_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9031,0.8917,0
+755,NInd295_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.891,0.8818,0
+756,NInd295_F_B,asli,MP3 32 kbps,asli,asli,1,1.5553,0.9479,0
+757,NInd295_F_B,asli,Telepon kabel G.711,asli,asli,1,1.6677,0.9706,0
+758,NInd295_F_B,asli,Seluler 2G,asli,asli,1,0.728,0.874,0
+759,NInd295_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6046,0.8289,0
+760,NInd295_F_B,asli,Awal terpotong,asli,asli,1,1.1001,0.9039,0
+761,NInd295_F_B,asli,Pembersih derau,asli,asli,1,1.4907,0.9019,0
+762,NInd295_F_B,asli,Kecepatan -3%,asli,asli,1,1.1446,0.9142,0
+763,NInd295_F_B,asli,Kecepatan +3%,asli,asli,1,1.1299,0.917,0
+764,NInd295_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1259,0.0,
+765,NInd295_F_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5633,0.5242,
+766,NInd295_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.0959,0.5199,
+767,NInd295_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8949,0.8347,15
+768,NInd295_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1438,0.878,7
+769,NInd297_F_B,asli,Kirim biasa,asli,asli,1,1.3478,0.8983,0
+770,NInd297_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.1412,0.8696,0
+771,NInd297_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0798,0.8678,0
+772,NInd297_F_B,asli,MP3 32 kbps,asli,asli,1,1.7371,0.942,0
+773,NInd297_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7874,0.9591,0
+774,NInd297_F_B,asli,Seluler 2G,asli,asli,1,0.9405,0.8543,0
+775,NInd297_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.683,0.8057,2
+776,NInd297_F_B,asli,Awal terpotong,asli,asli,1,1.3,0.8837,0
+777,NInd297_F_B,asli,Pembersih derau,asli,asli,1,1.5984,0.9054,0
+778,NInd297_F_B,asli,Kecepatan -3%,asli,asli,1,1.3243,0.8983,0
+779,NInd297_F_B,asli,Kecepatan +3%,asli,asli,1,1.3428,0.8939,0
+780,NInd297_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2918,0.0,
+781,NInd297_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.47,0.0,
+782,NInd297_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2954,0.5273,
+783,NInd297_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1637,0.8202,16
+784,NInd297_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3076,0.8553,8
+785,NInd299_F_J,asli,Kirim biasa,asli,asli,1,1.1782,0.9124,0
+786,NInd299_F_J,asli,Diteruskan sekali lagi,asli,asli,1,0.9061,0.8853,0
+787,NInd299_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.8713,0.8752,0
+788,NInd299_F_J,asli,MP3 32 kbps,asli,asli,1,1.5582,0.9505,0
+789,NInd299_F_J,asli,Telepon kabel G.711,asli,asli,1,1.6661,0.9718,0
+790,NInd299_F_J,asli,Seluler 2G,asli,asli,1,0.7966,0.8607,0
+791,NInd299_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6026,0.8247,0
+792,NInd299_F_J,asli,Awal terpotong,asli,asli,1,1.1623,0.8914,0
+793,NInd299_F_J,asli,Pembersih derau,asli,asli,1,1.4827,0.9082,0
+794,NInd299_F_J,asli,Kecepatan -3%,asli,asli,1,1.139,0.9111,0
+795,NInd299_F_J,asli,Kecepatan +3%,asli,asli,1,1.1432,0.9071,0
+796,NInd299_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1527,0.0,
+797,NInd299_F_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4743,0.0,
+798,NInd299_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1906,0.5282,
+799,NInd299_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9206,0.8323,15
+800,NInd299_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1825,0.878,7
+801,NInd301_F_U,asli,Kirim biasa,asli,asli,1,1.2613,0.9002,0
+802,NInd301_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0291,0.8657,0
+803,NInd301_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9938,0.8643,0
+804,NInd301_F_U,asli,MP3 32 kbps,asli,asli,1,1.661,0.9418,0
+805,NInd301_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7472,0.9593,0
+806,NInd301_F_U,asli,Seluler 2G,asli,asli,1,0.9593,0.8583,0
+807,NInd301_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6633,0.8021,2
+808,NInd301_F_U,asli,Awal terpotong,asli,asli,1,1.261,0.8786,0
+809,NInd301_F_U,asli,Pembersih derau,asli,asli,1,1.6655,0.9023,0
+810,NInd301_F_U,asli,Kecepatan -3%,asli,asli,1,1.2875,0.8975,0
+811,NInd301_F_U,asli,Kecepatan +3%,asli,asli,1,1.2931,0.8953,0
+812,NInd301_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2939,0.0,
+813,NInd301_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5068,0.5221,
+814,NInd301_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2698,0.5215,
+815,NInd301_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1349,0.813,16
+816,NInd301_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2281,0.8571,8
+817,NInd303_F_S,asli,Kirim biasa,asli,asli,1,1.2657,0.9134,0
+818,NInd303_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0473,0.8861,0
+819,NInd303_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0147,0.8826,0
+820,NInd303_F_S,asli,MP3 32 kbps,asli,asli,1,1.6417,0.9503,0
+821,NInd303_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7706,0.9662,0
+822,NInd303_F_S,asli,Seluler 2G,asli,asli,1,0.9844,0.8742,0
+823,NInd303_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7005,0.8253,0
+824,NInd303_F_S,asli,Awal terpotong,asli,asli,1,1.2513,0.9003,0
+825,NInd303_F_S,asli,Pembersih derau,asli,asli,1,1.6011,0.911,0
+826,NInd303_F_S,asli,Kecepatan -3%,asli,asli,1,1.1982,0.9128,0
+827,NInd303_F_S,asli,Kecepatan +3%,asli,asli,1,1.2393,0.9164,0
+828,NInd303_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.269,0.0,
+829,NInd303_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5506,0.5247,
+830,NInd303_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1815,0.5229,
+831,NInd303_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9926,0.8335,15
+832,NInd303_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2622,0.8704,8
+833,NInd305_M_U,asli,Kirim biasa,asli,asli,1,1.2339,0.9285,0
+834,NInd305_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9562,0.8986,0
+835,NInd305_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9819,0.8897,0
+836,NInd305_M_U,asli,MP3 32 kbps,asli,asli,1,1.5466,0.9469,0
+837,NInd305_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8025,0.9869,0
+838,NInd305_M_U,asli,Seluler 2G,asli,asli,1,0.8634,0.9026,0
+839,NInd305_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8179,0.869,0
+840,NInd305_M_U,asli,Awal terpotong,asli,asli,1,1.2699,0.9053,0
+841,NInd305_M_U,asli,Pembersih derau,asli,asli,1,1.3917,0.8956,0
+842,NInd305_M_U,asli,Kecepatan -3%,asli,asli,1,1.2601,0.9263,0
+843,NInd305_M_U,asli,Kecepatan +3%,asli,asli,1,1.2543,0.9243,0
+844,NInd305_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2186,0.0,
+845,NInd305_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4653,0.0,
+846,NInd305_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.343,0.5237,
+847,NInd305_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.948,0.8333,16
+848,NInd305_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2356,0.8873,7
+849,NInd307_F_S,asli,Kirim biasa,asli,asli,1,1.3403,0.9056,0
+850,NInd307_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0811,0.8744,0
+851,NInd307_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.1241,0.873,0
+852,NInd307_F_S,asli,MP3 32 kbps,asli,asli,1,1.7242,0.9444,0
+853,NInd307_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7885,0.9706,0
+854,NInd307_F_S,asli,Seluler 2G,asli,asli,1,1.0088,0.8676,0
+855,NInd307_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7575,0.8194,0
+856,NInd307_F_S,asli,Awal terpotong,asli,asli,1,1.3417,0.8866,0
+857,NInd307_F_S,asli,Pembersih derau,asli,asli,1,1.6593,0.9026,0
+858,NInd307_F_S,asli,Kecepatan -3%,asli,asli,1,1.3419,0.904,0
+859,NInd307_F_S,asli,Kecepatan +3%,asli,asli,1,1.3279,0.9008,0
+860,NInd307_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3373,0.0,
+861,NInd307_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5082,0.5173,
+862,NInd307_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3619,0.5209,
+863,NInd307_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1269,0.8072,16
+864,NInd307_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3448,0.8581,8
+865,NInd309_M_U,asli,Kirim biasa,asli,asli,1,1.2785,0.9257,0
+866,NInd309_M_U,asli,Diteruskan sekali lagi,asli,asli,1,1.088,0.9028,0
+867,NInd309_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0344,0.8919,0
+868,NInd309_M_U,asli,MP3 32 kbps,asli,asli,1,1.5448,0.9537,0
+869,NInd309_M_U,asli,Telepon kabel G.711,asli,asli,1,1.7932,0.9787,0
+870,NInd309_M_U,asli,Seluler 2G,asli,asli,1,0.9305,0.8877,0
+871,NInd309_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7694,0.8404,0
+872,NInd309_M_U,asli,Awal terpotong,asli,asli,1,1.2142,0.909,0
+873,NInd309_M_U,asli,Pembersih derau,asli,asli,1,1.5292,0.9024,0
+874,NInd309_M_U,asli,Kecepatan -3%,asli,asli,1,1.2342,0.9257,0
+875,NInd309_M_U,asli,Kecepatan +3%,asli,asli,1,1.2158,0.9201,0
+876,NInd309_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2139,0.0,
+877,NInd309_M_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5164,0.5253,
+878,NInd309_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2145,0.5216,
+879,NInd309_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.015,0.8394,14
+880,NInd309_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2646,0.8798,7
+881,NInd311_M_B,asli,Kirim biasa,asli,asli,1,1.2622,0.9066,0
+882,NInd311_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9886,0.878,0
+883,NInd311_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0744,0.872,0
+884,NInd311_M_B,asli,MP3 32 kbps,asli,asli,1,1.5753,0.9372,0
+885,NInd311_M_B,asli,Telepon kabel G.711,asli,asli,1,1.9042,0.9805,0
+886,NInd311_M_B,asli,Seluler 2G,asli,asli,1,0.9329,0.8977,0
+887,NInd311_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7461,0.8355,0
+888,NInd311_M_B,asli,Awal terpotong,asli,asli,1,1.2214,0.8851,0
+889,NInd311_M_B,asli,Pembersih derau,asli,asli,1,1.6058,0.8947,0
+890,NInd311_M_B,asli,Kecepatan -3%,asli,asli,1,1.27,0.9034,0
+891,NInd311_M_B,asli,Kecepatan +3%,asli,asli,1,1.2569,0.9079,0
+892,NInd311_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2807,0.0,
+893,NInd311_M_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6144,0.5185,
+894,NInd311_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3183,0.5132,
+895,NInd311_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0087,0.8225,16
+896,NInd311_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2833,0.8659,7
+897,NInd313_F_S,asli,Kirim biasa,asli,asli,1,1.2855,0.9193,0
+898,NInd313_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0426,0.8893,0
+899,NInd313_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0371,0.8931,0
+900,NInd313_F_S,asli,MP3 32 kbps,asli,asli,1,1.6111,0.9515,0
+901,NInd313_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7103,0.9728,0
+902,NInd313_F_S,asli,Seluler 2G,asli,asli,1,0.9122,0.875,0
+903,NInd313_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6796,0.8356,0
+904,NInd313_F_S,asli,Awal terpotong,asli,asli,1,1.229,0.9075,0
+905,NInd313_F_S,asli,Pembersih derau,asli,asli,1,1.5496,0.9035,0
+906,NInd313_F_S,asli,Kecepatan -3%,asli,asli,1,1.2521,0.9122,0
+907,NInd313_F_S,asli,Kecepatan +3%,asli,asli,1,1.2523,0.9176,0
+908,NInd313_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.251,0.0,
+909,NInd313_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4313,0.0,
+910,NInd313_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2479,0.5177,
+911,NInd313_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0595,0.8368,15
+912,NInd313_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2406,0.8762,7
+913,NInd315_M_B,asli,Kirim biasa,asli,asli,1,1.2687,0.9138,0
+914,NInd315_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0178,0.88,0
+915,NInd315_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0839,0.8734,0
+916,NInd315_M_B,asli,MP3 32 kbps,asli,asli,1,1.6141,0.9382,0
+917,NInd315_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8468,0.9779,0
+918,NInd315_M_B,asli,Seluler 2G,asli,asli,1,0.9819,0.8967,0
+919,NInd315_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7921,0.8321,0
+920,NInd315_M_B,asli,Awal terpotong,asli,asli,1,1.2742,0.8918,0
+921,NInd315_M_B,asli,Pembersih derau,asli,asli,1,1.5162,0.8958,0
+922,NInd315_M_B,asli,Kecepatan -3%,asli,asli,1,1.2584,0.9104,0
+923,NInd315_M_B,asli,Kecepatan +3%,asli,asli,1,1.2518,0.9082,0
+924,NInd315_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1784,0.0,
+925,NInd315_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4143,0.0,
+926,NInd315_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2655,0.5201,
+927,NInd315_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0078,0.8241,15
+928,NInd315_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.265,0.8674,8
+929,NInd317_F_B,asli,Kirim biasa,asli,asli,1,1.2431,0.9229,0
+930,NInd317_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0077,0.8955,0
+931,NInd317_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9767,0.8885,0
+932,NInd317_F_B,asli,MP3 32 kbps,asli,asli,1,1.593,0.9539,0
+933,NInd317_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7213,0.9748,0
+934,NInd317_F_B,asli,Seluler 2G,asli,asli,1,0.8114,0.8822,0
+935,NInd317_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6867,0.8384,0
+936,NInd317_F_B,asli,Awal terpotong,asli,asli,1,1.1946,0.8997,0
+937,NInd317_F_B,asli,Pembersih derau,asli,asli,1,1.505,0.9102,0
+938,NInd317_F_B,asli,Kecepatan -3%,asli,asli,1,1.2284,0.9198,0
+939,NInd317_F_B,asli,Kecepatan +3%,asli,asli,1,1.2295,0.9173,0
+940,NInd317_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2203,0.0,
+941,NInd317_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.476,0.0,
+942,NInd317_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2552,0.5247,
+943,NInd317_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9885,0.8488,14
+944,NInd317_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2416,0.8881,5
+945,NInd319_F_B,asli,Kirim biasa,asli,asli,1,1.3838,0.9114,0
+946,NInd319_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.1409,0.8887,0
+947,NInd319_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.1583,0.8784,0
+948,NInd319_F_B,asli,MP3 32 kbps,asli,asli,1,1.7842,0.9503,0
+949,NInd319_F_B,asli,Telepon kabel G.711,asli,asli,1,1.8724,0.9722,0
+950,NInd319_F_B,asli,Seluler 2G,asli,asli,1,1.0992,0.879,0
+951,NInd319_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7667,0.8341,3
+952,NInd319_F_B,asli,Awal terpotong,asli,asli,1,1.3415,0.8964,0
+953,NInd319_F_B,asli,Pembersih derau,asli,asli,1,1.66,0.9052,0
+954,NInd319_F_B,asli,Kecepatan -3%,asli,asli,1,1.3904,0.9126,0
+955,NInd319_F_B,asli,Kecepatan +3%,asli,asli,1,1.3442,0.9122,0
+956,NInd319_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3599,0.0,
+957,NInd319_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4376,0.0,
+958,NInd319_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.284,0.5211,
+959,NInd319_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1202,0.8247,15
+960,NInd319_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3793,0.8712,8
+961,NInd321_F_S,asli,Kirim biasa,asli,asli,1,1.2513,0.9173,0
+962,NInd321_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0157,0.8929,0
+963,NInd321_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9673,0.8909,0
+964,NInd321_F_S,asli,MP3 32 kbps,asli,asli,1,1.6907,0.9497,0
+965,NInd321_F_S,asli,Telepon kabel G.711,asli,asli,1,1.8491,0.9756,0
+966,NInd321_F_S,asli,Seluler 2G,asli,asli,1,0.9543,0.8686,0
+967,NInd321_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7875,0.8444,0
+968,NInd321_F_S,asli,Awal terpotong,asli,asli,1,1.1845,0.8997,0
+969,NInd321_F_S,asli,Pembersih derau,asli,asli,1,1.61,0.9126,0
+970,NInd321_F_S,asli,Kecepatan -3%,asli,asli,1,1.2673,0.9158,0
+971,NInd321_F_S,asli,Kecepatan +3%,asli,asli,1,1.2649,0.916,0
+972,NInd321_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2274,0.0,
+973,NInd321_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6184,0.5249,
+974,NInd321_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2825,0.5253,
+975,NInd321_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9971,0.8315,15
+976,NInd321_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2677,0.8816,7
+977,NInd323_F_U,asli,Kirim biasa,asli,asli,1,1.2258,0.9153,0
+978,NInd323_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9752,0.8843,0
+979,NInd323_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0067,0.8835,0
+980,NInd323_F_U,asli,MP3 32 kbps,asli,asli,1,1.6029,0.9499,0
+981,NInd323_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7388,0.9752,0
+982,NInd323_F_U,asli,Seluler 2G,asli,asli,1,0.9014,0.8734,0
+983,NInd323_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7062,0.8449,0
+984,NInd323_F_U,asli,Awal terpotong,asli,asli,1,1.1971,0.8982,0
+985,NInd323_F_U,asli,Pembersih derau,asli,asli,1,1.5337,0.9025,0
+986,NInd323_F_U,asli,Kecepatan -3%,asli,asli,1,1.2293,0.9144,0
+987,NInd323_F_U,asli,Kecepatan +3%,asli,asli,1,1.2146,0.9134,0
+988,NInd323_F_U,bermasalah,Rekaman asli tanpa tanda,isi berbeda,ditolak,1,0.5007,0.6493,
+989,NInd323_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4751,0.0,
+990,NInd323_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2867,0.5292,
+991,NInd323_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.011,0.8341,15
+992,NInd323_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2167,0.877,7
+993,NInd325_M_U,asli,Kirim biasa,asli,asli,1,1.2191,0.9086,0
+994,NInd325_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9617,0.876,0
+995,NInd325_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.969,0.8706,0
+996,NInd325_M_U,asli,MP3 32 kbps,asli,asli,1,1.5857,0.9416,0
+997,NInd325_M_U,asli,Telepon kabel G.711,asli,asli,1,1.7536,0.9756,0
+998,NInd325_M_U,asli,Seluler 2G,asli,asli,1,0.9653,0.8947,0
+999,NInd325_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6679,0.8221,0
+1000,NInd325_M_U,asli,Awal terpotong,asli,asli,1,1.2432,0.8865,0
+1001,NInd325_M_U,asli,Pembersih derau,asli,asli,1,1.5,0.8875,0
+1002,NInd325_M_U,asli,Kecepatan -3%,asli,asli,1,1.2508,0.9102,0
+1003,NInd325_M_U,asli,Kecepatan +3%,asli,asli,1,1.2568,0.913,0
+1004,NInd325_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1848,0.0,
+1005,NInd325_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4622,0.0,
+1006,NInd325_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2366,0.5294,
+1007,NInd325_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9779,0.8215,15
+1008,NInd325_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2476,0.8631,8
+1009,NInd327_M_U,asli,Kirim biasa,asli,asli,1,1.2169,0.9072,0
+1010,NInd327_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9785,0.8754,0
+1011,NInd327_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0083,0.876,0
+1012,NInd327_M_U,asli,MP3 32 kbps,asli,asli,1,1.6609,0.9428,0
+1013,NInd327_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8095,0.9714,0
+1014,NInd327_M_U,asli,Seluler 2G,asli,asli,1,0.9388,0.8865,0
+1015,NInd327_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6633,0.8243,0
+1016,NInd327_M_U,asli,Awal terpotong,asli,asli,1,1.2432,0.8948,0
+1017,NInd327_M_U,asli,Pembersih derau,asli,asli,1,1.5782,0.8934,0
+1018,NInd327_M_U,asli,Kecepatan -3%,asli,asli,1,1.2683,0.9086,0
+1019,NInd327_M_U,asli,Kecepatan +3%,asli,asli,1,1.2305,0.9084,0
+1020,NInd327_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1534,0.0,
+1021,NInd327_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.383,0.0,
+1022,NInd327_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.233,0.5196,
+1023,NInd327_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9438,0.8241,15
+1024,NInd327_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2191,0.8645,8
+1025,NInd329_M_S,asli,Kirim biasa,asli,asli,1,1.3052,0.8977,0
+1026,NInd329_M_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0791,0.8682,0
+1027,NInd329_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0742,0.8633,0
+1028,NInd329_M_S,asli,MP3 32 kbps,asli,asli,1,1.6947,0.9414,0
+1029,NInd329_M_S,asli,Telepon kabel G.711,asli,asli,1,1.797,0.9557,0
+1030,NInd329_M_S,asli,Seluler 2G,asli,asli,1,0.9031,0.874,0
+1031,NInd329_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.64,0.8124,2
+1032,NInd329_M_S,asli,Awal terpotong,asli,asli,1,1.2266,0.8884,0
+1033,NInd329_M_S,asli,Pembersih derau,asli,asli,1,1.6086,0.8982,0
+1034,NInd329_M_S,asli,Kecepatan -3%,asli,asli,1,1.3039,0.9008,0
+1035,NInd329_M_S,asli,Kecepatan +3%,asli,asli,1,1.2746,0.8915,0
+1036,NInd329_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3239,0.0,
+1037,NInd329_M_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6633,0.5209,
+1038,NInd329_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3387,0.5184,
+1039,NInd329_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0027,0.8102,16
+1040,NInd329_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2869,0.8609,7
+1041,NInd331_F_S,asli,Kirim biasa,asli,asli,1,1.2995,0.8921,0
+1042,NInd331_F_S,asli,Diteruskan sekali lagi,asli,asli,1,0.9783,0.8657,0
+1043,NInd331_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.988,0.8565,0
+1044,NInd331_F_S,asli,MP3 32 kbps,asli,asli,1,1.6991,0.9414,0
+1045,NInd331_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7757,0.9603,0
+1046,NInd331_F_S,asli,Seluler 2G,asli,asli,1,0.8588,0.8557,0
+1047,NInd331_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6427,0.7874,1
+1048,NInd331_F_S,asli,Awal terpotong,asli,asli,1,1.2657,0.8845,0
+1049,NInd331_F_S,asli,Pembersih derau,asli,asli,1,1.6381,0.9024,0
+1050,NInd331_F_S,asli,Kecepatan -3%,asli,asli,1,1.2751,0.9001,0
+1051,NInd331_F_S,asli,Kecepatan +3%,asli,asli,1,1.2844,0.893,0
+1052,NInd331_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3123,0.0,
+1053,NInd331_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3789,0.0,
+1054,NInd331_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2466,0.5297,
+1055,NInd331_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9852,0.8076,15
+1056,NInd331_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2331,0.8553,8
+1057,NInd333_M_B,asli,Kirim biasa,asli,asli,1,1.233,0.8992,0
+1058,NInd333_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9683,0.87,0
+1059,NInd333_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9763,0.8686,0
+1060,NInd333_M_B,asli,MP3 32 kbps,asli,asli,1,1.6716,0.9406,0
+1061,NInd333_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8672,0.9801,0
+1062,NInd333_M_B,asli,Seluler 2G,asli,asli,1,0.9899,0.8941,0
+1063,NInd333_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7291,0.8269,0
+1064,NInd333_M_B,asli,Awal terpotong,asli,asli,1,1.1845,0.8874,0
+1065,NInd333_M_B,asli,Pembersih derau,asli,asli,1,1.6502,0.8875,0
+1066,NInd333_M_B,asli,Kecepatan -3%,asli,asli,1,1.1968,0.904,0
+1067,NInd333_M_B,asli,Kecepatan +3%,asli,asli,1,1.2013,0.8988,0
+1068,NInd333_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2559,0.0,
+1069,NInd333_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4258,0.0,
+1070,NInd333_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.309,0.522,
+1071,NInd333_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0402,0.8198,15
+1072,NInd333_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2421,0.8577,7
+1073,NInd335_M_B,asli,Kirim biasa,asli,asli,1,1.2482,0.9044,0
+1074,NInd335_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0029,0.8774,0
+1075,NInd335_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0413,0.8706,0
+1076,NInd335_M_B,asli,MP3 32 kbps,asli,asli,1,1.5511,0.9394,0
+1077,NInd335_M_B,asli,Telepon kabel G.711,asli,asli,1,1.777,0.9734,0
+1078,NInd335_M_B,asli,Seluler 2G,asli,asli,1,0.9525,0.8869,0
+1079,NInd335_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7502,0.8156,0
+1080,NInd335_M_B,asli,Awal terpotong,asli,asli,1,1.2035,0.8898,0
+1081,NInd335_M_B,asli,Pembersih derau,asli,asli,1,1.4327,0.8839,0
+1082,NInd335_M_B,asli,Kecepatan -3%,asli,asli,1,1.24,0.9076,0
+1083,NInd335_M_B,asli,Kecepatan +3%,asli,asli,1,1.22,0.9057,0
+1084,NInd335_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1714,0.0,
+1085,NInd335_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4321,0.0,
+1086,NInd335_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2589,0.525,
+1087,NInd335_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9853,0.8182,16
+1088,NInd335_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2413,0.8702,7
+1089,NInd337_M_U,asli,Kirim biasa,asli,asli,1,1.1993,0.9219,0
+1090,NInd337_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9335,0.8885,0
+1091,NInd337_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9643,0.8863,0
+1092,NInd337_M_U,asli,MP3 32 kbps,asli,asli,1,1.4702,0.9469,0
+1093,NInd337_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8292,0.9855,0
+1094,NInd337_M_U,asli,Seluler 2G,asli,asli,1,0.9143,0.8963,0
+1095,NInd337_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8046,0.872,0
+1096,NInd337_M_U,asli,Awal terpotong,asli,asli,1,1.1761,0.9085,0
+1097,NInd337_M_U,asli,Pembersih derau,asli,asli,1,1.4294,0.909,0
+1098,NInd337_M_U,asli,Kecepatan -3%,asli,asli,1,1.2323,0.9193,0
+1099,NInd337_M_U,asli,Kecepatan +3%,asli,asli,1,1.134,0.9128,0
+1100,NInd337_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2369,0.0,
+1101,NInd337_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3736,0.0,
+1102,NInd337_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.19,0.523,
+1103,NInd337_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9368,0.8353,16
+1104,NInd337_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2282,0.8881,6
+1105,NInd339_F_U,asli,Kirim biasa,asli,asli,1,1.2855,0.9209,0
+1106,NInd339_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0895,0.8923,0
+1107,NInd339_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0723,0.8929,0
+1108,NInd339_F_U,asli,MP3 32 kbps,asli,asli,1,1.7079,0.9477,0
+1109,NInd339_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7968,0.9702,0
+1110,NInd339_F_U,asli,Seluler 2G,asli,asli,1,1.0121,0.8682,0
+1111,NInd339_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7401,0.8341,0
+1112,NInd339_F_U,asli,Awal terpotong,asli,asli,1,1.3082,0.9074,0
+1113,NInd339_F_U,asli,Pembersih derau,asli,asli,1,1.6629,0.9068,0
+1114,NInd339_F_U,asli,Kecepatan -3%,asli,asli,1,1.3435,0.9159,0
+1115,NInd339_F_U,asli,Kecepatan +3%,asli,asli,1,1.2655,0.9171,0
+1116,NInd339_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2502,0.0,
+1117,NInd339_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.359,0.0,
+1118,NInd339_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.252,0.5213,
+1119,NInd339_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.034,0.84,14
+1120,NInd339_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2756,0.879,7
+1121,NInd341_M_S,asli,Kirim biasa,asli,asli,1,1.2628,0.8919,0
+1122,NInd341_M_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0088,0.8535,0
+1123,NInd341_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0344,0.8514,0
+1124,NInd341_M_S,asli,MP3 32 kbps,asli,asli,1,1.5819,0.9366,0
+1125,NInd341_M_S,asli,Telepon kabel G.711,asli,asli,1,1.7131,0.9517,0
+1126,NInd341_M_S,asli,Seluler 2G,asli,asli,1,0.8593,0.8639,0
+1127,NInd341_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.5995,0.7846,3
+1128,NInd341_M_S,asli,Awal terpotong,asli,asli,1,1.1696,0.8745,0
+1129,NInd341_M_S,asli,Pembersih derau,asli,asli,1,1.5596,0.8837,0
+1130,NInd341_M_S,asli,Kecepatan -3%,asli,asli,1,1.2422,0.8957,0
+1131,NInd341_M_S,asli,Kecepatan +3%,asli,asli,1,1.2254,0.8854,0
+1132,NInd341_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2811,0.0,
+1133,NInd341_M_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3854,0.0,
+1134,NInd341_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3502,0.5185,
+1135,NInd341_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9952,0.8148,15
+1136,NInd341_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2917,0.8442,8
+1137,NInd343_M_B,asli,Kirim biasa,asli,asli,1,1.3277,0.9086,0
+1138,NInd343_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0429,0.8826,0
+1139,NInd343_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0797,0.8764,0
+1140,NInd343_M_B,asli,MP3 32 kbps,asli,asli,1,1.6457,0.9463,0
+1141,NInd343_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8105,0.971,0
+1142,NInd343_M_B,asli,Seluler 2G,asli,asli,1,0.9404,0.8837,0
+1143,NInd343_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6845,0.812,0
+1144,NInd343_M_B,asli,Awal terpotong,asli,asli,1,1.2925,0.8974,0
+1145,NInd343_M_B,asli,Pembersih derau,asli,asli,1,1.5874,0.8982,0
+1146,NInd343_M_B,asli,Kecepatan -3%,asli,asli,1,1.2777,0.9132,0
+1147,NInd343_M_B,asli,Kecepatan +3%,asli,asli,1,1.2837,0.9106,0
+1148,NInd343_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3022,0.0,
+1149,NInd343_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4276,0.0,
+1150,NInd343_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3804,0.5227,
+1151,NInd343_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0799,0.8249,16
+1152,NInd343_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3405,0.8645,8
+1153,NInd345_M_U,asli,Kirim biasa,asli,asli,1,1.2166,0.8911,0
+1154,NInd345_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9833,0.8565,0
+1155,NInd345_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9487,0.8551,0
+1156,NInd345_M_U,asli,MP3 32 kbps,asli,asli,1,1.6144,0.9283,0
+1157,NInd345_M_U,asli,Telepon kabel G.711,asli,asli,1,1.7475,0.9599,0
+1158,NInd345_M_U,asli,Seluler 2G,asli,asli,1,0.8514,0.8686,0
+1159,NInd345_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.5401,0.7882,2
+1160,NInd345_M_U,asli,Awal terpotong,asli,asli,1,1.206,0.8673,0
+1161,NInd345_M_U,asli,Pembersih derau,asli,asli,1,1.5767,0.8858,0
+1162,NInd345_M_U,asli,Kecepatan -3%,asli,asli,1,1.2086,0.8933,0
+1163,NInd345_M_U,asli,Kecepatan +3%,asli,asli,1,1.1891,0.8895,0
+1164,NInd345_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2653,0.0,
+1165,NInd345_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.2667,0.0,
+1166,NInd345_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2285,0.5127,
+1167,NInd345_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9719,0.8209,15
+1168,NInd345_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.163,0.8521,7
+1169,NInd347_M_B,asli,Kirim biasa,asli,asli,1,1.2888,0.908,0
+1170,NInd347_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0144,0.8784,0
+1171,NInd347_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.108,0.875,0
+1172,NInd347_M_B,asli,MP3 32 kbps,asli,asli,1,1.6152,0.9358,0
+1173,NInd347_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8831,0.9773,0
+1174,NInd347_M_B,asli,Seluler 2G,asli,asli,1,0.9795,0.8957,0
+1175,NInd347_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7183,0.8344,0
+1176,NInd347_M_B,asli,Awal terpotong,asli,asli,1,1.2536,0.8897,0
+1177,NInd347_M_B,asli,Pembersih derau,asli,asli,1,1.5759,0.8875,0
+1178,NInd347_M_B,asli,Kecepatan -3%,asli,asli,1,1.2699,0.9076,0
+1179,NInd347_M_B,asli,Kecepatan +3%,asli,asli,1,1.247,0.9031,0
+1180,NInd347_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.332,0.0,
+1181,NInd347_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4112,0.0,
+1182,NInd347_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3611,0.5205,
+1183,NInd347_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0651,0.8233,16
+1184,NInd347_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2863,0.8671,8
+1185,NInd349_F_S,asli,Kirim biasa,asli,asli,1,1.2313,0.9046,0
+1186,NInd349_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0244,0.876,0
+1187,NInd349_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9938,0.8732,0
+1188,NInd349_F_S,asli,MP3 32 kbps,asli,asli,1,1.7504,0.943,0
+1189,NInd349_F_S,asli,Telepon kabel G.711,asli,asli,1,1.9427,0.9762,0
+1190,NInd349_F_S,asli,Seluler 2G,asli,asli,1,1.0959,0.8752,0
+1191,NInd349_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7509,0.8326,0
+1192,NInd349_F_S,asli,Awal terpotong,asli,asli,1,1.2936,0.8902,0
+1193,NInd349_F_S,asli,Pembersih derau,asli,asli,1,1.721,0.9091,0
+1194,NInd349_F_S,asli,Kecepatan -3%,asli,asli,1,1.2848,0.9053,0
+1195,NInd349_F_S,asli,Kecepatan +3%,asli,asli,1,1.2895,0.9053,0
+1196,NInd349_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3167,0.0,
+1197,NInd349_F_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4595,0.0,
+1198,NInd349_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.314,0.5189,
+1199,NInd349_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0359,0.8223,15
+1200,NInd349_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2295,0.8684,7
+1201,NInd351_F_U,asli,Kirim biasa,asli,asli,1,1.2377,0.9165,0
+1202,NInd351_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0355,0.8905,0
+1203,NInd351_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0168,0.8929,0
+1204,NInd351_F_U,asli,MP3 32 kbps,asli,asli,1,1.7051,0.9457,0
+1205,NInd351_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7904,0.968,0
+1206,NInd351_F_U,asli,Seluler 2G,asli,asli,1,0.9598,0.8702,0
+1207,NInd351_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6819,0.8293,0
+1208,NInd351_F_U,asli,Awal terpotong,asli,asli,1,1.2433,0.9026,0
+1209,NInd351_F_U,asli,Pembersih derau,asli,asli,1,1.7277,0.9058,0
+1210,NInd351_F_U,asli,Kecepatan -3%,asli,asli,1,1.2404,0.9124,0
+1211,NInd351_F_U,asli,Kecepatan +3%,asli,asli,1,1.282,0.908,0
+1212,NInd351_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2759,0.0,
+1213,NInd351_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4779,0.0,
+1214,NInd351_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2407,0.5219,
+1215,NInd351_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0123,0.8307,15
+1216,NInd351_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2042,0.8694,7
+1217,NInd353_M_B,asli,Kirim biasa,asli,asli,1,1.2307,0.8814,0
+1218,NInd353_M_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9814,0.8472,0
+1219,NInd353_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0142,0.8384,0
+1220,NInd353_M_B,asli,MP3 32 kbps,asli,asli,1,1.5718,0.9304,0
+1221,NInd353_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8267,0.9644,0
+1222,NInd353_M_B,asli,Seluler 2G,asli,asli,1,0.8242,0.8684,0
+1223,NInd353_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.5505,0.7967,1
+1224,NInd353_M_B,asli,Awal terpotong,asli,asli,1,1.2154,0.8674,0
+1225,NInd353_M_B,asli,Pembersih derau,asli,asli,1,1.5104,0.8831,0
+1226,NInd353_M_B,asli,Kecepatan -3%,asli,asli,1,1.235,0.8782,0
+1227,NInd353_M_B,asli,Kecepatan +3%,asli,asli,1,1.2641,0.8885,0
+1228,NInd353_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.166,0.0,
+1229,NInd353_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.49,0.0,
+1230,NInd353_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2441,0.5296,
+1231,NInd353_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9695,0.8035,16
+1232,NInd353_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2197,0.8388,8
+1233,NInd355_F_S,asli,Kirim biasa,asli,asli,1,1.2166,0.912,0
+1234,NInd355_F_S,asli,Diteruskan sekali lagi,asli,asli,1,0.9547,0.8829,0
+1235,NInd355_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,0.9556,0.8748,0
+1236,NInd355_F_S,asli,MP3 32 kbps,asli,asli,1,1.7272,0.9424,0
+1237,NInd355_F_S,asli,Telepon kabel G.711,asli,asli,1,1.8259,0.9658,0
+1238,NInd355_F_S,asli,Seluler 2G,asli,asli,1,0.9157,0.8633,0
+1239,NInd355_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6173,0.8211,0
+1240,NInd355_F_S,asli,Awal terpotong,asli,asli,1,1.204,0.8895,0
+1241,NInd355_F_S,asli,Pembersih derau,asli,asli,1,1.6457,0.9054,0
+1242,NInd355_F_S,asli,Kecepatan -3%,asli,asli,1,1.2115,0.9038,0
+1243,NInd355_F_S,asli,Kecepatan +3%,asli,asli,1,1.1791,0.9032,0
+1244,NInd355_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3122,0.0,
+1245,NInd355_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6662,0.5212,
+1246,NInd355_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.302,0.5208,
+1247,NInd355_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0401,0.8311,16
+1248,NInd355_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1877,0.8756,7
+1249,NInd357_F_U,asli,Kirim biasa,asli,asli,1,1.2928,0.8925,0
+1250,NInd357_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.0442,0.8627,0
+1251,NInd357_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9847,0.8541,0
+1252,NInd357_F_U,asli,MP3 32 kbps,asli,asli,1,1.6857,0.938,0
+1253,NInd357_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7342,0.967,0
+1254,NInd357_F_U,asli,Seluler 2G,asli,asli,1,0.8475,0.8698,0
+1255,NInd357_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.5565,0.7808,3
+1256,NInd357_F_U,asli,Awal terpotong,asli,asli,1,1.2328,0.8867,0
+1257,NInd357_F_U,asli,Pembersih derau,asli,asli,1,1.584,0.9016,0
+1258,NInd357_F_U,asli,Kecepatan -3%,asli,asli,1,1.2654,0.8929,0
+1259,NInd357_F_U,asli,Kecepatan +3%,asli,asli,1,1.2356,0.8891,0
+1260,NInd357_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2551,0.0,
+1261,NInd357_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4463,0.0,
+1262,NInd357_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1873,0.5251,
+1263,NInd357_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0588,0.8241,14
+1264,NInd357_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2922,0.8498,7
+1265,NInd359_F_B,asli,Kirim biasa,asli,asli,1,1.2403,0.9106,0
+1266,NInd359_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0248,0.8861,0
+1267,NInd359_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9809,0.8752,0
+1268,NInd359_F_B,asli,MP3 32 kbps,asli,asli,1,1.6195,0.9493,0
+1269,NInd359_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7627,0.9771,0
+1270,NInd359_F_B,asli,Seluler 2G,asli,asli,1,0.8481,0.8784,0
+1271,NInd359_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7221,0.8368,0
+1272,NInd359_F_B,asli,Awal terpotong,asli,asli,1,1.177,0.8948,0
+1273,NInd359_F_B,asli,Pembersih derau,asli,asli,1,1.4784,0.8986,0
+1274,NInd359_F_B,asli,Kecepatan -3%,asli,asli,1,1.2747,0.9198,0
+1275,NInd359_F_B,asli,Kecepatan +3%,asli,asli,1,1.227,0.9117,0
+1276,NInd359_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2404,0.0,
+1277,NInd359_F_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5774,0.5231,
+1278,NInd359_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1894,0.5272,
+1279,NInd359_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9844,0.8327,15
+1280,NInd359_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2374,0.8758,8
+1281,NInd361_M_B,asli,Kirim biasa,asli,asli,1,1.3862,0.9243,0
+1282,NInd361_M_B,asli,Diteruskan sekali lagi,asli,asli,1,1.1429,0.8965,0
+1283,NInd361_M_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.1764,0.8899,0
+1284,NInd361_M_B,asli,MP3 32 kbps,asli,asli,1,1.6969,0.9565,0
+1285,NInd361_M_B,asli,Telepon kabel G.711,asli,asli,1,1.8103,0.9756,0
+1286,NInd361_M_B,asli,Seluler 2G,asli,asli,1,0.8863,0.8742,0
+1287,NInd361_M_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6596,0.8338,0
+1288,NInd361_M_B,asli,Awal terpotong,asli,asli,1,1.3314,0.9002,0
+1289,NInd361_M_B,asli,Pembersih derau,asli,asli,1,1.676,0.9009,0
+1290,NInd361_M_B,asli,Kecepatan -3%,asli,asli,1,1.3874,0.9249,0
+1291,NInd361_M_B,asli,Kecepatan +3%,asli,asli,1,1.3372,0.9199,0
+1292,NInd361_M_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2439,0.0,
+1293,NInd361_M_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.422,0.0,
+1294,NInd361_M_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3954,0.5232,
+1295,NInd361_M_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1307,0.8357,15
+1296,NInd361_M_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3322,0.8816,8
+1297,NInd363_F_U,asli,Kirim biasa,asli,asli,1,1.1929,0.9155,0
+1298,NInd363_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9456,0.8911,0
+1299,NInd363_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9454,0.8863,0
+1300,NInd363_F_U,asli,MP3 32 kbps,asli,asli,1,1.6696,0.9495,0
+1301,NInd363_F_U,asli,Telepon kabel G.711,asli,asli,1,1.8182,0.9674,0
+1302,NInd363_F_U,asli,Seluler 2G,asli,asli,1,0.9585,0.8756,0
+1303,NInd363_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.7231,0.8291,0
+1304,NInd363_F_U,asli,Awal terpotong,asli,asli,1,1.2342,0.8948,0
+1305,NInd363_F_U,asli,Pembersih derau,asli,asli,1,1.5982,0.9106,0
+1306,NInd363_F_U,asli,Kecepatan -3%,asli,asli,1,1.2328,0.907,0
+1307,NInd363_F_U,asli,Kecepatan +3%,asli,asli,1,1.1729,0.9068,0
+1308,NInd363_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2351,0.0,
+1309,NInd363_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6042,0.5189,
+1310,NInd363_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1679,0.5279,
+1311,NInd363_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9244,0.8223,15
+1312,NInd363_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1917,0.8728,7
+1313,NInd365_F_B,asli,Kirim biasa,asli,asli,1,1.2258,0.9215,0
+1314,NInd365_F_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9852,0.8969,0
+1315,NInd365_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.036,0.8905,0
+1316,NInd365_F_B,asli,MP3 32 kbps,asli,asli,1,1.6049,0.9495,0
+1317,NInd365_F_B,asli,Telepon kabel G.711,asli,asli,1,1.8108,0.9809,0
+1318,NInd365_F_B,asli,Seluler 2G,asli,asli,1,0.8457,0.8698,0
+1319,NInd365_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7132,0.8478,0
+1320,NInd365_F_B,asli,Awal terpotong,asli,asli,1,1.2044,0.9077,0
+1321,NInd365_F_B,asli,Pembersih derau,asli,asli,1,1.5982,0.9058,0
+1322,NInd365_F_B,asli,Kecepatan -3%,asli,asli,1,1.2277,0.9225,0
+1323,NInd365_F_B,asli,Kecepatan +3%,asli,asli,1,1.2266,0.9213,0
+1324,NInd365_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2923,0.0,
+1325,NInd365_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4588,0.0,
+1326,NInd365_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2846,0.5274,
+1327,NInd365_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9962,0.8337,15
+1328,NInd365_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2729,0.8788,8
+1329,NInd367_F_B,asli,Kirim biasa,asli,asli,1,1.2886,0.9076,0
+1330,NInd367_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0667,0.879,0
+1331,NInd367_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0273,0.8665,0
+1332,NInd367_F_B,asli,MP3 32 kbps,asli,asli,1,1.677,0.9434,0
+1333,NInd367_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7266,0.9754,0
+1334,NInd367_F_B,asli,Seluler 2G,asli,asli,1,0.861,0.8674,0
+1335,NInd367_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6481,0.8116,2
+1336,NInd367_F_B,asli,Awal terpotong,asli,asli,1,1.2198,0.8919,0
+1337,NInd367_F_B,asli,Pembersih derau,asli,asli,1,1.4599,0.8999,0
+1338,NInd367_F_B,asli,Kecepatan -3%,asli,asli,1,1.2771,0.9021,0
+1339,NInd367_F_B,asli,Kecepatan +3%,asli,asli,1,1.2456,0.9001,0
+1340,NInd367_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2636,0.0,
+1341,NInd367_F_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5154,0.5199,
+1342,NInd367_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2666,0.5225,
+1343,NInd367_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0089,0.8285,16
+1344,NInd367_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2681,0.8599,7
+1345,NInd369_M_U,asli,Kirim biasa,asli,asli,1,1.2492,0.9183,0
+1346,NInd369_M_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9918,0.8905,0
+1347,NInd369_M_U,asli,Kompresi berat 12 kbps,asli,asli,1,0.9696,0.8826,0
+1348,NInd369_M_U,asli,MP3 32 kbps,asli,asli,1,1.5794,0.9404,0
+1349,NInd369_M_U,asli,Telepon kabel G.711,asli,asli,1,1.8132,0.9771,0
+1350,NInd369_M_U,asli,Seluler 2G,asli,asli,1,0.9175,0.9056,0
+1351,NInd369_M_U,asli,Derau ruangan 20 dB,asli,asli,1,0.8247,0.8458,0
+1352,NInd369_M_U,asli,Awal terpotong,asli,asli,1,1.2072,0.901,0
+1353,NInd369_M_U,asli,Pembersih derau,asli,asli,1,1.537,0.8956,0
+1354,NInd369_M_U,asli,Kecepatan -3%,asli,asli,1,1.2041,0.9163,0
+1355,NInd369_M_U,asli,Kecepatan +3%,asli,asli,1,1.22,0.9157,0
+1356,NInd369_M_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2018,0.0,
+1357,NInd369_M_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4012,0.0,
+1358,NInd369_M_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2359,0.5235,
+1359,NInd369_M_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9972,0.8335,16
+1360,NInd369_M_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2268,0.8698,7
+1361,NInd371_F_J,asli,Kirim biasa,asli,asli,1,1.2599,0.9195,0
+1362,NInd371_F_J,asli,Diteruskan sekali lagi,asli,asli,1,0.997,0.8867,0
+1363,NInd371_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.9547,0.8806,0
+1364,NInd371_F_J,asli,MP3 32 kbps,asli,asli,1,1.7119,0.9491,0
+1365,NInd371_F_J,asli,Telepon kabel G.711,asli,asli,1,1.8916,0.9793,0
+1366,NInd371_F_J,asli,Seluler 2G,asli,asli,1,0.8936,0.8883,0
+1367,NInd371_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.7807,0.8567,0
+1368,NInd371_F_J,asli,Awal terpotong,asli,asli,1,1.2983,0.9006,0
+1369,NInd371_F_J,asli,Pembersih derau,asli,asli,1,1.6394,0.908,0
+1370,NInd371_F_J,asli,Kecepatan -3%,asli,asli,1,1.2702,0.9152,0
+1371,NInd371_F_J,asli,Kecepatan +3%,asli,asli,1,1.2781,0.9184,0
+1372,NInd371_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1657,0.0,
+1373,NInd371_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5492,0.5165,
+1374,NInd371_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2581,0.5191,
+1375,NInd371_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9782,0.8386,15
+1376,NInd371_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2469,0.87,8
+1377,NInd373_F_B,asli,Kirim biasa,asli,asli,1,1.2854,0.9036,0
+1378,NInd373_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0723,0.8752,0
+1379,NInd373_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.1183,0.8694,0
+1380,NInd373_F_B,asli,MP3 32 kbps,asli,asli,1,1.7068,0.9459,0
+1381,NInd373_F_B,asli,Telepon kabel G.711,asli,asli,1,1.8184,0.9577,0
+1382,NInd373_F_B,asli,Seluler 2G,asli,asli,1,0.9859,0.8637,0
+1383,NInd373_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6174,0.7981,2
+1384,NInd373_F_B,asli,Awal terpotong,asli,asli,1,1.3177,0.8833,0
+1385,NInd373_F_B,asli,Pembersih derau,asli,asli,1,1.6895,0.8915,0
+1386,NInd373_F_B,asli,Kecepatan -3%,asli,asli,1,1.3259,0.9023,0
+1387,NInd373_F_B,asli,Kecepatan +3%,asli,asli,1,1.3004,0.9053,0
+1388,NInd373_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3385,0.0,
+1389,NInd373_F_B,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5206,0.5185,
+1390,NInd373_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3229,0.522,
+1391,NInd373_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0864,0.8205,16
+1392,NInd373_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3073,0.8593,8
+1393,NInd375_M_S,asli,Kirim biasa,asli,asli,1,1.2834,0.9062,0
+1394,NInd375_M_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0509,0.8774,0
+1395,NInd375_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0655,0.8684,0
+1396,NInd375_M_S,asli,MP3 32 kbps,asli,asli,1,1.7185,0.9428,0
+1397,NInd375_M_S,asli,Telepon kabel G.711,asli,asli,1,1.8416,0.9672,0
+1398,NInd375_M_S,asli,Seluler 2G,asli,asli,1,0.9152,0.881,0
+1399,NInd375_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6637,0.7973,1
+1400,NInd375_M_S,asli,Awal terpotong,asli,asli,1,1.2343,0.8877,0
+1401,NInd375_M_S,asli,Pembersih derau,asli,asli,1,1.6819,0.8941,0
+1402,NInd375_M_S,asli,Kecepatan -3%,asli,asli,1,1.2961,0.9022,0
+1403,NInd375_M_S,asli,Kecepatan +3%,asli,asli,1,1.2965,0.9012,0
+1404,NInd375_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3265,0.0,
+1405,NInd375_M_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6268,0.5161,
+1406,NInd375_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3008,0.5158,
+1407,NInd375_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0775,0.8233,16
+1408,NInd375_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2773,0.8627,8
+1409,NInd377_F_B,asli,Kirim biasa,asli,asli,1,1.2609,0.9078,0
+1410,NInd377_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.058,0.8826,0
+1411,NInd377_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,1.0317,0.8818,0
+1412,NInd377_F_B,asli,MP3 32 kbps,asli,asli,1,1.6795,0.9418,0
+1413,NInd377_F_B,asli,Telepon kabel G.711,asli,asli,1,1.8733,0.9668,0
+1414,NInd377_F_B,asli,Seluler 2G,asli,asli,1,1.0259,0.8661,0
+1415,NInd377_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.754,0.8247,0
+1416,NInd377_F_B,asli,Awal terpotong,asli,asli,1,1.2155,0.894,0
+1417,NInd377_F_B,asli,Pembersih derau,asli,asli,1,1.6326,0.8957,0
+1418,NInd377_F_B,asli,Kecepatan -3%,asli,asli,1,1.2925,0.9135,0
+1419,NInd377_F_B,asli,Kecepatan +3%,asli,asli,1,1.2522,0.9026,0
+1420,NInd377_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.303,0.0,
+1421,NInd377_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4041,0.0,
+1422,NInd377_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2845,0.5208,
+1423,NInd377_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0443,0.8263,15
+1424,NInd377_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2516,0.8698,7
+1425,NInd379_F_J,asli,Kirim biasa,asli,asli,1,1.2533,0.9008,0
+1426,NInd379_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0804,0.8758,0
+1427,NInd379_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0076,0.8647,0
+1428,NInd379_F_J,asli,MP3 32 kbps,asli,asli,1,1.6981,0.943,0
+1429,NInd379_F_J,asli,Telepon kabel G.711,asli,asli,1,1.8205,0.9593,0
+1430,NInd379_F_J,asli,Seluler 2G,asli,asli,1,0.9992,0.8635,0
+1431,NInd379_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6656,0.8068,0
+1432,NInd379_F_J,asli,Awal terpotong,asli,asli,1,1.2545,0.8906,0
+1433,NInd379_F_J,asli,Pembersih derau,asli,asli,1,1.653,0.9052,0
+1434,NInd379_F_J,asli,Kecepatan -3%,asli,asli,1,1.2511,0.8942,0
+1435,NInd379_F_J,asli,Kecepatan +3%,asli,asli,1,1.2832,0.8887,0
+1436,NInd379_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3193,0.0,
+1437,NInd379_F_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4637,0.0,
+1438,NInd379_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.242,0.5301,
+1439,NInd379_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0568,0.817,16
+1440,NInd379_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2556,0.8573,8
+1441,NInd381_F_S,asli,Kirim biasa,asli,asli,1,1.3144,0.9318,0
+1442,NInd381_F_S,asli,Diteruskan sekali lagi,asli,asli,1,1.1023,0.906,0
+1443,NInd381_F_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0698,0.9002,0
+1444,NInd381_F_S,asli,MP3 32 kbps,asli,asli,1,1.6506,0.9533,0
+1445,NInd381_F_S,asli,Telepon kabel G.711,asli,asli,1,1.7632,0.9777,0
+1446,NInd381_F_S,asli,Seluler 2G,asli,asli,1,0.9407,0.8756,0
+1447,NInd381_F_S,asli,Derau ruangan 20 dB,asli,asli,1,0.7619,0.8396,0
+1448,NInd381_F_S,asli,Awal terpotong,asli,asli,1,1.2775,0.9112,0
+1449,NInd381_F_S,asli,Pembersih derau,asli,asli,1,1.6143,0.9081,0
+1450,NInd381_F_S,asli,Kecepatan -3%,asli,asli,1,1.2664,0.9228,0
+1451,NInd381_F_S,asli,Kecepatan +3%,asli,asli,1,1.2959,0.927,0
+1452,NInd381_F_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2843,0.0,
+1453,NInd381_F_S,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5277,0.5184,
+1454,NInd381_F_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2542,0.5225,
+1455,NInd381_F_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1307,0.8434,14
+1456,NInd381_F_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.265,0.8865,8
+1457,NInd383_F_B,asli,Kirim biasa,asli,asli,1,1.2366,0.9126,0
+1458,NInd383_F_B,asli,Diteruskan sekali lagi,asli,asli,1,0.9855,0.8871,0
+1459,NInd383_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9633,0.8847,0
+1460,NInd383_F_B,asli,MP3 32 kbps,asli,asli,1,1.6305,0.9475,0
+1461,NInd383_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7962,0.9712,0
+1462,NInd383_F_B,asli,Seluler 2G,asli,asli,1,0.8829,0.8696,0
+1463,NInd383_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.6921,0.8359,0
+1464,NInd383_F_B,asli,Awal terpotong,asli,asli,1,1.1894,0.8966,0
+1465,NInd383_F_B,asli,Pembersih derau,asli,asli,1,1.5548,0.9,0
+1466,NInd383_F_B,asli,Kecepatan -3%,asli,asli,1,1.2129,0.9183,0
+1467,NInd383_F_B,asli,Kecepatan +3%,asli,asli,1,1.207,0.9137,0
+1468,NInd383_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2812,0.0,
+1469,NInd383_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4846,0.0,
+1470,NInd383_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2821,0.5243,
+1471,NInd383_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9346,0.8231,16
+1472,NInd383_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1981,0.869,7
+1473,NInd385_F_J,asli,Kirim biasa,asli,asli,1,1.2326,0.9126,0
+1474,NInd385_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0382,0.8839,0
+1475,NInd385_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0126,0.879,0
+1476,NInd385_F_J,asli,MP3 32 kbps,asli,asli,1,1.6735,0.9505,0
+1477,NInd385_F_J,asli,Telepon kabel G.711,asli,asli,1,1.732,0.9742,0
+1478,NInd385_F_J,asli,Seluler 2G,asli,asli,1,0.8285,0.879,0
+1479,NInd385_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.7031,0.8317,0
+1480,NInd385_F_J,asli,Awal terpotong,asli,asli,1,1.2213,0.8989,0
+1481,NInd385_F_J,asli,Pembersih derau,asli,asli,1,1.536,0.9053,0
+1482,NInd385_F_J,asli,Kecepatan -3%,asli,asli,1,1.2991,0.913,0
+1483,NInd385_F_J,asli,Kecepatan +3%,asli,asli,1,1.2213,0.9088,0
+1484,NInd385_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2395,0.0,
+1485,NInd385_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5361,0.5172,
+1486,NInd385_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.255,0.5197,
+1487,NInd385_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9786,0.8078,16
+1488,NInd385_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2094,0.8585,8
+1489,NInd387_F_J,asli,Kirim biasa,asli,asli,1,1.2054,0.905,0
+1490,NInd387_F_J,asli,Diteruskan sekali lagi,asli,asli,1,0.9891,0.8752,0
+1491,NInd387_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,0.9368,0.8714,0
+1492,NInd387_F_J,asli,MP3 32 kbps,asli,asli,1,1.6548,0.9531,0
+1493,NInd387_F_J,asli,Telepon kabel G.711,asli,asli,1,1.5897,0.9567,0
+1494,NInd387_F_J,asli,Seluler 2G,asli,asli,1,0.7109,0.8714,0
+1495,NInd387_F_J,asli,Derau ruangan 20 dB,tanpa tanda,asli,0,0.4892,0.0,
+1496,NInd387_F_J,asli,Awal terpotong,asli,asli,1,1.1329,0.8895,0
+1497,NInd387_F_J,asli,Pembersih derau,asli,asli,1,1.5402,0.8991,0
+1498,NInd387_F_J,asli,Kecepatan -3%,asli,asli,1,1.1976,0.9091,0
+1499,NInd387_F_J,asli,Kecepatan +3%,asli,asli,1,1.2045,0.9085,0
+1500,NInd387_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2823,0.0,
+1501,NInd387_F_J,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.447,0.0,
+1502,NInd387_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1848,0.5287,
+1503,NInd387_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.991,0.8219,15
+1504,NInd387_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1981,0.8617,7
+1505,NInd389_F_U,asli,Kirim biasa,asli,asli,1,1.2666,0.9112,0
+1506,NInd389_F_U,asli,Diteruskan sekali lagi,asli,asli,1,0.9995,0.8839,0
+1507,NInd389_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0013,0.88,0
+1508,NInd389_F_U,asli,MP3 32 kbps,asli,asli,1,1.6866,0.9467,0
+1509,NInd389_F_U,asli,Telepon kabel G.711,asli,asli,1,1.7684,0.969,0
+1510,NInd389_F_U,asli,Seluler 2G,asli,asli,1,0.8659,0.8754,0
+1511,NInd389_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6722,0.8238,0
+1512,NInd389_F_U,asli,Awal terpotong,asli,asli,1,1.2649,0.8966,0
+1513,NInd389_F_U,asli,Pembersih derau,asli,asli,1,1.6595,0.8987,0
+1514,NInd389_F_U,asli,Kecepatan -3%,asli,asli,1,1.2832,0.9089,0
+1515,NInd389_F_U,asli,Kecepatan +3%,asli,asli,1,1.2593,0.9058,0
+1516,NInd389_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2676,0.0,
+1517,NInd389_F_U,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3953,0.0,
+1518,NInd389_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2769,0.5204,
+1519,NInd389_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9766,0.8263,15
+1520,NInd389_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2535,0.869,7
+1521,NInd391_M_S,asli,Kirim biasa,asli,asli,1,1.2505,0.909,0
+1522,NInd391_M_S,asli,Diteruskan sekali lagi,asli,asli,1,1.0384,0.8822,0
+1523,NInd391_M_S,asli,Kompresi berat 12 kbps,asli,asli,1,1.0241,0.8722,0
+1524,NInd391_M_S,asli,MP3 32 kbps,asli,asli,1,1.6481,0.9446,0
+1525,NInd391_M_S,asli,Telepon kabel G.711,asli,asli,1,1.7995,0.9618,0
+1526,NInd391_M_S,asli,Seluler 2G,asli,asli,1,0.9545,0.8822,0
+1527,NInd391_M_S,asli,Derau ruangan 20 dB,asli,asli,1,0.6654,0.8134,0
+1528,NInd391_M_S,asli,Awal terpotong,asli,asli,1,1.2421,0.8931,0
+1529,NInd391_M_S,asli,Pembersih derau,asli,asli,1,1.5391,0.8969,0
+1530,NInd391_M_S,asli,Kecepatan -3%,asli,asli,1,1.2436,0.9036,0
+1531,NInd391_M_S,asli,Kecepatan +3%,asli,asli,1,1.2508,0.902,0
+1532,NInd391_M_S,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1305,0.0,
+1533,NInd391_M_S,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3675,0.0,
+1534,NInd391_M_S,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.248,0.5216,
+1535,NInd391_M_S,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0781,0.8315,15
+1536,NInd391_M_S,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2643,0.8724,7
+1537,NInd393_F_J,asli,Kirim biasa,asli,asli,1,1.2816,0.9169,0
+1538,NInd393_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.049,0.8897,0
+1539,NInd393_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.0543,0.8871,0
+1540,NInd393_F_J,asli,MP3 32 kbps,asli,asli,1,1.6399,0.9505,0
+1541,NInd393_F_J,asli,Telepon kabel G.711,asli,asli,1,1.7706,0.9771,0
+1542,NInd393_F_J,asli,Seluler 2G,asli,asli,1,1.0146,0.8863,0
+1543,NInd393_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.7876,0.845,2
+1544,NInd393_F_J,asli,Awal terpotong,asli,asli,1,1.242,0.901,0
+1545,NInd393_F_J,asli,Pembersih derau,asli,asli,1,1.6154,0.9047,0
+1546,NInd393_F_J,asli,Kecepatan -3%,asli,asli,1,1.2494,0.9175,0
+1547,NInd393_F_J,asli,Kecepatan +3%,asli,asli,1,1.2755,0.9165,0
+1548,NInd393_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3173,0.0,
+1549,NInd393_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6173,0.5223,
+1550,NInd393_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2984,0.5223,
+1551,NInd393_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0522,0.8263,16
+1552,NInd393_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2834,0.8728,8
+1553,NInd395_F_J,asli,Kirim biasa,asli,asli,1,1.295,0.913,0
+1554,NInd395_F_J,asli,Diteruskan sekali lagi,asli,asli,1,1.0739,0.8883,0
+1555,NInd395_F_J,asli,Kompresi berat 12 kbps,asli,asli,1,1.075,0.8865,0
+1556,NInd395_F_J,asli,MP3 32 kbps,asli,asli,1,1.6087,0.9457,0
+1557,NInd395_F_J,asli,Telepon kabel G.711,asli,asli,1,1.7941,0.9694,0
+1558,NInd395_F_J,asli,Seluler 2G,asli,asli,1,0.9073,0.8726,0
+1559,NInd395_F_J,asli,Derau ruangan 20 dB,asli,asli,1,0.6881,0.8267,0
+1560,NInd395_F_J,asli,Awal terpotong,asli,asli,1,1.3103,0.8952,0
+1561,NInd395_F_J,asli,Pembersih derau,asli,asli,1,1.5354,0.9049,0
+1562,NInd395_F_J,asli,Kecepatan -3%,asli,asli,1,1.2572,0.9117,0
+1563,NInd395_F_J,asli,Kecepatan +3%,asli,asli,1,1.2907,0.9109,0
+1564,NInd395_F_J,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2743,0.0,
+1565,NInd395_F_J,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6048,0.5204,
+1566,NInd395_F_J,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2906,0.517,
+1567,NInd395_F_J,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0534,0.8319,14
+1568,NInd395_F_J,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3073,0.8718,7
+1569,NInd397_F_U,asli,Kirim biasa,asli,asli,1,1.2692,0.9048,0
+1570,NInd397_F_U,asli,Diteruskan sekali lagi,asli,asli,1,1.019,0.8776,0
+1571,NInd397_F_U,asli,Kompresi berat 12 kbps,asli,asli,1,1.0716,0.8764,0
+1572,NInd397_F_U,asli,MP3 32 kbps,asli,asli,1,1.7062,0.9374,0
+1573,NInd397_F_U,asli,Telepon kabel G.711,asli,asli,1,1.8345,0.9565,0
+1574,NInd397_F_U,asli,Seluler 2G,asli,asli,1,0.9586,0.8549,0
+1575,NInd397_F_U,asli,Derau ruangan 20 dB,asli,asli,1,0.6552,0.82,0
+1576,NInd397_F_U,asli,Awal terpotong,asli,asli,1,1.2618,0.8895,0
+1577,NInd397_F_U,asli,Pembersih derau,asli,asli,1,1.6781,0.902,0
+1578,NInd397_F_U,asli,Kecepatan -3%,asli,asli,1,1.2802,0.9021,0
+1579,NInd397_F_U,asli,Kecepatan +3%,asli,asli,1,1.2541,0.8993,0
+1580,NInd397_F_U,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3286,0.0,
+1581,NInd397_F_U,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5903,0.5184,
+1582,NInd397_F_U,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3634,0.5166,
+1583,NInd397_F_U,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.014,0.818,17
+1584,NInd397_F_U,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.311,0.8605,8
+1585,NInd399_F_B,asli,Kirim biasa,asli,asli,1,1.2598,0.913,0
+1586,NInd399_F_B,asli,Diteruskan sekali lagi,asli,asli,1,1.0529,0.8837,0
+1587,NInd399_F_B,asli,Kompresi berat 12 kbps,asli,asli,1,0.9402,0.8831,0
+1588,NInd399_F_B,asli,MP3 32 kbps,asli,asli,1,1.6413,0.9525,0
+1589,NInd399_F_B,asli,Telepon kabel G.711,asli,asli,1,1.7232,0.972,0
+1590,NInd399_F_B,asli,Seluler 2G,asli,asli,1,0.9113,0.869,0
+1591,NInd399_F_B,asli,Derau ruangan 20 dB,asli,asli,1,0.7038,0.8289,0
+1592,NInd399_F_B,asli,Awal terpotong,asli,asli,1,1.1651,0.9027,0
+1593,NInd399_F_B,asli,Pembersih derau,asli,asli,1,1.4916,0.9057,0
+1594,NInd399_F_B,asli,Kecepatan -3%,asli,asli,1,1.2613,0.9153,0
+1595,NInd399_F_B,asli,Kecepatan +3%,asli,asli,1,1.1923,0.9097,0
+1596,NInd399_F_B,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1852,0.0,
+1597,NInd399_F_B,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3578,0.0,
+1598,NInd399_F_B,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2706,0.53,
+1599,NInd399_F_B,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0057,0.8337,15
+1600,NInd399_F_B,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2545,0.8736,8
+1601,EInd001_F_Bli,asli,Kirim biasa,asli,asli,1,1.2751,0.8903,0
+1602,EInd001_F_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.0604,0.8569,0
+1603,EInd001_F_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.0614,0.85,0
+1604,EInd001_F_Bli,asli,MP3 32 kbps,asli,asli,1,1.5491,0.9418,0
+1605,EInd001_F_Bli,asli,Telepon kabel G.711,asli,asli,1,1.6217,0.9432,0
+1606,EInd001_F_Bli,asli,Seluler 2G,asli,asli,1,0.8623,0.8333,0
+1607,EInd001_F_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.6337,0.7967,4
+1608,EInd001_F_Bli,asli,Awal terpotong,asli,asli,1,1.248,0.8753,0
+1609,EInd001_F_Bli,asli,Pembersih derau,asli,asli,1,1.4098,0.8993,0
+1610,EInd001_F_Bli,asli,Kecepatan -3%,asli,asli,1,1.2813,0.8894,0
+1611,EInd001_F_Bli,asli,Kecepatan +3%,asli,asli,1,1.2417,0.8902,0
+1612,EInd001_F_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3176,0.0,
+1613,EInd001_F_Bli,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3695,0.0,
+1614,EInd001_F_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3521,0.5249,
+1615,EInd001_F_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.079,0.809,16
+1616,EInd001_F_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2764,0.8482,9
+1617,EInd002_M_Bli,asli,Kirim biasa,asli,asli,1,1.3833,0.913,0
+1618,EInd002_M_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.1503,0.8826,0
+1619,EInd002_M_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.109,0.8808,0
+1620,EInd002_M_Bli,asli,MP3 32 kbps,asli,asli,1,1.6006,0.9487,0
+1621,EInd002_M_Bli,asli,Telepon kabel G.711,asli,asli,1,1.7949,0.9654,0
+1622,EInd002_M_Bli,asli,Seluler 2G,asli,asli,1,1.005,0.8899,0
+1623,EInd002_M_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.8871,0.836,0
+1624,EInd002_M_Bli,asli,Awal terpotong,asli,asli,1,1.3063,0.8979,0
+1625,EInd002_M_Bli,asli,Pembersih derau,asli,asli,1,1.5337,0.8873,0
+1626,EInd002_M_Bli,asli,Kecepatan -3%,asli,asli,1,1.346,0.9198,0
+1627,EInd002_M_Bli,asli,Kecepatan +3%,asli,asli,1,1.3102,0.9131,0
+1628,EInd002_M_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3771,0.0,
+1629,EInd002_M_Bli,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4078,0.0,
+1630,EInd002_M_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3136,0.5232,
+1631,EInd002_M_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1137,0.8271,16
+1632,EInd002_M_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3563,0.8748,7
+1633,EInd003_F_Bli,asli,Kirim biasa,asli,asli,1,1.3509,0.9219,0
+1634,EInd003_F_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.1311,0.8907,0
+1635,EInd003_F_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.1257,0.8855,0
+1636,EInd003_F_Bli,asli,MP3 32 kbps,asli,asli,1,1.6653,0.9533,0
+1637,EInd003_F_Bli,asli,Telepon kabel G.711,asli,asli,1,1.834,0.9692,0
+1638,EInd003_F_Bli,asli,Seluler 2G,asli,asli,1,0.9905,0.8617,0
+1639,EInd003_F_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.9374,0.846,1
+1640,EInd003_F_Bli,asli,Awal terpotong,asli,asli,1,1.2808,0.8982,0
+1641,EInd003_F_Bli,asli,Pembersih derau,asli,asli,1,1.6059,0.9033,0
+1642,EInd003_F_Bli,asli,Kecepatan -3%,asli,asli,1,1.3508,0.9144,0
+1643,EInd003_F_Bli,asli,Kecepatan +3%,asli,asli,1,1.3464,0.9176,0
+1644,EInd003_F_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2431,0.0,
+1645,EInd003_F_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5234,0.5171,
+1646,EInd003_F_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.4099,0.5247,
+1647,EInd003_F_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1363,0.8335,15
+1648,EInd003_F_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3889,0.8748,8
+1649,EInd004_M_Bli,asli,Kirim biasa,asli,asli,1,1.3199,0.9064,0
+1650,EInd004_M_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.126,0.872,0
+1651,EInd004_M_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.1329,0.8726,0
+1652,EInd004_M_Bli,asli,MP3 32 kbps,asli,asli,1,1.578,0.9479,0
+1653,EInd004_M_Bli,asli,Telepon kabel G.711,asli,asli,1,1.8044,0.9779,0
+1654,EInd004_M_Bli,asli,Seluler 2G,asli,asli,1,0.8558,0.882,0
+1655,EInd004_M_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.8582,0.837,0
+1656,EInd004_M_Bli,asli,Awal terpotong,asli,asli,1,1.2949,0.8967,0
+1657,EInd004_M_Bli,asli,Pembersih derau,asli,asli,1,1.5606,0.8895,0
+1658,EInd004_M_Bli,asli,Kecepatan -3%,asli,asli,1,1.2901,0.9,0
+1659,EInd004_M_Bli,asli,Kecepatan +3%,asli,asli,1,1.308,0.9046,0
+1660,EInd004_M_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2466,0.0,
+1661,EInd004_M_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.7258,0.5152,
+1662,EInd004_M_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2784,0.5185,
+1663,EInd004_M_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9565,0.8188,16
+1664,EInd004_M_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3315,0.8639,8
+1665,EInd005_F_Bli,asli,Kirim biasa,asli,asli,1,1.2779,0.9046,0
+1666,EInd005_F_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.0634,0.872,0
+1667,EInd005_F_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,0.9869,0.8742,0
+1668,EInd005_F_Bli,asli,MP3 32 kbps,asli,asli,1,1.5416,0.945,0
+1669,EInd005_F_Bli,asli,Telepon kabel G.711,asli,asli,1,1.5278,0.9358,0
+1670,EInd005_F_Bli,asli,Seluler 2G,asli,asli,1,0.8276,0.8597,2
+1671,EInd005_F_Bli,asli,Derau ruangan 20 dB,ada sisipan,asli,0,0.6229,0.8019,5
+1672,EInd005_F_Bli,asli,Awal terpotong,asli,asli,1,1.1964,0.8909,0
+1673,EInd005_F_Bli,asli,Pembersih derau,asli,asli,1,1.3935,0.9036,0
+1674,EInd005_F_Bli,asli,Kecepatan -3%,asli,asli,1,1.2705,0.9017,0
+1675,EInd005_F_Bli,asli,Kecepatan +3%,asli,asli,1,1.2649,0.9047,0
+1676,EInd005_F_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1944,0.0,
+1677,EInd005_F_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5295,0.5236,
+1678,EInd005_F_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1236,0.5183,
+1679,EInd005_F_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9546,0.8134,16
+1680,EInd005_F_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2146,0.8746,8
+1681,EInd006_M_Bli,asli,Kirim biasa,asli,asli,1,1.3816,0.9237,0
+1682,EInd006_M_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.1837,0.8947,0
+1683,EInd006_M_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.0904,0.8959,0
+1684,EInd006_M_Bli,asli,MP3 32 kbps,asli,asli,1,1.6823,0.9583,0
+1685,EInd006_M_Bli,asli,Telepon kabel G.711,asli,asli,1,1.8548,0.9785,0
+1686,EInd006_M_Bli,asli,Seluler 2G,asli,asli,1,1.0115,0.8812,0
+1687,EInd006_M_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.9152,0.8547,0
+1688,EInd006_M_Bli,asli,Awal terpotong,asli,asli,1,1.3081,0.9056,0
+1689,EInd006_M_Bli,asli,Pembersih derau,asli,asli,1,1.5182,0.9047,0
+1690,EInd006_M_Bli,asli,Kecepatan -3%,asli,asli,1,1.3362,0.9201,0
+1691,EInd006_M_Bli,asli,Kecepatan +3%,asli,asli,1,1.3438,0.918,0
+1692,EInd006_M_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2898,0.0,
+1693,EInd006_M_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5606,0.5203,
+1694,EInd006_M_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3378,0.5248,
+1695,EInd006_M_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0971,0.8458,15
+1696,EInd006_M_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3729,0.8774,7
+1697,EInd007_F_Bli,asli,Kirim biasa,asli,asli,1,1.2775,0.905,0
+1698,EInd007_F_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.0652,0.8756,0
+1699,EInd007_F_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.0255,0.8688,0
+1700,EInd007_F_Bli,asli,MP3 32 kbps,asli,asli,1,1.6678,0.9432,0
+1701,EInd007_F_Bli,asli,Telepon kabel G.711,asli,asli,1,1.6379,0.9225,2
+1702,EInd007_F_Bli,asli,Seluler 2G,asli,asli,1,0.8837,0.8388,3
+1703,EInd007_F_Bli,asli,Derau ruangan 20 dB,ada sisipan,asli,0,0.5618,0.7705,6
+1704,EInd007_F_Bli,asli,Awal terpotong,asli,asli,1,1.2202,0.8853,0
+1705,EInd007_F_Bli,asli,Pembersih derau,asli,asli,1,1.4686,0.9001,0
+1706,EInd007_F_Bli,asli,Kecepatan -3%,asli,asli,1,1.2908,0.9039,0
+1707,EInd007_F_Bli,asli,Kecepatan +3%,asli,asli,1,1.2586,0.8945,0
+1708,EInd007_F_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1937,0.0,
+1709,EInd007_F_Bli,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3401,0.0,
+1710,EInd007_F_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1661,0.5293,
+1711,EInd007_F_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9913,0.8209,15
+1712,EInd007_F_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2615,0.8627,7
+1713,EInd008_M_Bli,asli,Kirim biasa,asli,asli,1,1.2968,0.914,0
+1714,EInd008_M_Bli,asli,Diteruskan sekali lagi,asli,asli,1,1.0759,0.8853,0
+1715,EInd008_M_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,1.0563,0.8845,0
+1716,EInd008_M_Bli,asli,MP3 32 kbps,asli,asli,1,1.5763,0.9511,0
+1717,EInd008_M_Bli,asli,Telepon kabel G.711,asli,asli,1,1.7456,0.9517,0
+1718,EInd008_M_Bli,asli,Seluler 2G,asli,asli,1,0.9348,0.8784,0
+1719,EInd008_M_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.7493,0.8134,1
+1720,EInd008_M_Bli,asli,Awal terpotong,asli,asli,1,1.2726,0.902,0
+1721,EInd008_M_Bli,asli,Pembersih derau,asli,asli,1,1.4951,0.8886,0
+1722,EInd008_M_Bli,asli,Kecepatan -3%,asli,asli,1,1.2708,0.912,0
+1723,EInd008_M_Bli,asli,Kecepatan +3%,asli,asli,1,1.2755,0.908,0
+1724,EInd008_M_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2879,0.0,
+1725,EInd008_M_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6109,0.5184,
+1726,EInd008_M_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3358,0.5211,
+1727,EInd008_M_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1085,0.8293,16
+1728,EInd008_M_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2949,0.8744,7
+1729,EInd009_F_Bli,asli,Kirim biasa,asli,asli,1,1.1471,0.9066,0
+1730,EInd009_F_Bli,asli,Diteruskan sekali lagi,asli,asli,1,0.9219,0.8762,0
+1731,EInd009_F_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,0.9085,0.8732,0
+1732,EInd009_F_Bli,asli,MP3 32 kbps,asli,asli,1,1.5299,0.9497,0
+1733,EInd009_F_Bli,asli,Telepon kabel G.711,asli,asli,1,1.6001,0.9579,0
+1734,EInd009_F_Bli,asli,Seluler 2G,asli,asli,1,0.6966,0.8599,0
+1735,EInd009_F_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.5907,0.8002,0
+1736,EInd009_F_Bli,asli,Awal terpotong,asli,asli,1,1.1243,0.8933,0
+1737,EInd009_F_Bli,asli,Pembersih derau,asli,asli,1,1.4018,0.8894,0
+1738,EInd009_F_Bli,asli,Kecepatan -3%,asli,asli,1,1.151,0.9069,0
+1739,EInd009_F_Bli,asli,Kecepatan +3%,asli,asli,1,1.1534,0.9103,0
+1740,EInd009_F_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2136,0.0,
+1741,EInd009_F_Bli,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.542,0.5174,
+1742,EInd009_F_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2038,0.5139,
+1743,EInd009_F_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9495,0.8309,14
+1744,EInd009_F_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1735,0.869,8
+1745,EInd010_M_Bli,asli,Kirim biasa,asli,asli,1,1.2073,0.91,0
+1746,EInd010_M_Bli,asli,Diteruskan sekali lagi,asli,asli,1,0.9648,0.8798,0
+1747,EInd010_M_Bli,asli,Kompresi berat 12 kbps,asli,asli,1,0.9969,0.8814,0
+1748,EInd010_M_Bli,asli,MP3 32 kbps,asli,asli,1,1.5905,0.9527,0
+1749,EInd010_M_Bli,asli,Telepon kabel G.711,asli,asli,1,1.6578,0.9497,0
+1750,EInd010_M_Bli,asli,Seluler 2G,asli,asli,1,0.8725,0.8607,0
+1751,EInd010_M_Bli,asli,Derau ruangan 20 dB,asli,asli,1,0.6478,0.8158,2
+1752,EInd010_M_Bli,asli,Awal terpotong,asli,asli,1,1.1978,0.8963,0
+1753,EInd010_M_Bli,asli,Pembersih derau,asli,asli,1,1.5382,0.8914,0
+1754,EInd010_M_Bli,asli,Kecepatan -3%,asli,asli,1,1.1782,0.9125,0
+1755,EInd010_M_Bli,asli,Kecepatan +3%,asli,asli,1,1.1828,0.9103,0
+1756,EInd010_M_Bli,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3049,0.0,
+1757,EInd010_M_Bli,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3847,0.0,
+1758,EInd010_M_Bli,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2787,0.5226,
+1759,EInd010_M_Bli,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.945,0.8207,15
+1760,EInd010_M_Bli,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2412,0.8774,7
+1761,EInd001_F_Btk,asli,Kirim biasa,asli,asli,1,1.3829,0.9239,0
+1762,EInd001_F_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1169,0.8957,0
+1763,EInd001_F_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.0932,0.8983,0
+1764,EInd001_F_Btk,asli,MP3 32 kbps,asli,asli,1,1.6959,0.9557,0
+1765,EInd001_F_Btk,asli,Telepon kabel G.711,asli,asli,1,1.8173,0.9779,0
+1766,EInd001_F_Btk,asli,Seluler 2G,asli,asli,1,0.9541,0.8678,0
+1767,EInd001_F_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.799,0.8508,0
+1768,EInd001_F_Btk,asli,Awal terpotong,asli,asli,1,1.3799,0.9117,0
+1769,EInd001_F_Btk,asli,Pembersih derau,asli,asli,1,1.5244,0.9096,0
+1770,EInd001_F_Btk,asli,Kecepatan -3%,asli,asli,1,1.3446,0.9234,0
+1771,EInd001_F_Btk,asli,Kecepatan +3%,asli,asli,1,1.369,0.9248,0
+1772,EInd001_F_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2615,0.0,
+1773,EInd001_F_Btk,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5258,0.5176,
+1774,EInd001_F_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3987,0.5217,
+1775,EInd001_F_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0772,0.8327,15
+1776,EInd001_F_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3872,0.8831,7
+1777,EInd002_M_Btk,asli,Kirim biasa,asli,asli,1,1.2645,0.9122,0
+1778,EInd002_M_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.0636,0.88,0
+1779,EInd002_M_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.0601,0.8728,0
+1780,EInd002_M_Btk,asli,MP3 32 kbps,asli,asli,1,1.5729,0.9519,0
+1781,EInd002_M_Btk,asli,Telepon kabel G.711,asli,asli,1,1.7199,0.9696,0
+1782,EInd002_M_Btk,asli,Seluler 2G,asli,asli,1,0.9181,0.8855,0
+1783,EInd002_M_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.7123,0.8362,0
+1784,EInd002_M_Btk,asli,Awal terpotong,asli,asli,1,1.2669,0.8951,0
+1785,EInd002_M_Btk,asli,Pembersih derau,asli,asli,1,1.4857,0.8946,0
+1786,EInd002_M_Btk,asli,Kecepatan -3%,asli,asli,1,1.324,0.9106,0
+1787,EInd002_M_Btk,asli,Kecepatan +3%,asli,asli,1,1.2945,0.9148,0
+1788,EInd002_M_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2989,0.0,
+1789,EInd002_M_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4545,0.0,
+1790,EInd002_M_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3457,0.5206,
+1791,EInd002_M_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0141,0.8182,15
+1792,EInd002_M_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2665,0.8645,8
+1793,EInd003_F_Btk,asli,Kirim biasa,asli,asli,1,1.2496,0.9193,0
+1794,EInd003_F_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.0701,0.8923,0
+1795,EInd003_F_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,0.9992,0.8839,0
+1796,EInd003_F_Btk,asli,MP3 32 kbps,asli,asli,1,1.4958,0.9543,0
+1797,EInd003_F_Btk,asli,Telepon kabel G.711,asli,asli,1,1.6406,0.9652,0
+1798,EInd003_F_Btk,asli,Seluler 2G,asli,asli,1,0.9048,0.8581,0
+1799,EInd003_F_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.7678,0.8355,0
+1800,EInd003_F_Btk,asli,Awal terpotong,asli,asli,1,1.1842,0.9065,0
+1801,EInd003_F_Btk,asli,Pembersih derau,asli,asli,1,1.3742,0.9001,0
+1802,EInd003_F_Btk,asli,Kecepatan -3%,asli,asli,1,1.2227,0.9179,0
+1803,EInd003_F_Btk,asli,Kecepatan +3%,asli,asli,1,1.201,0.9093,0
+1804,EInd003_F_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2335,0.0,
+1805,EInd003_F_Btk,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5659,0.5167,
+1806,EInd003_F_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2957,0.5286,
+1807,EInd003_F_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9842,0.8293,15
+1808,EInd003_F_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2646,0.8798,7
+1809,EInd004_M_Btk,asli,Kirim biasa,asli,asli,1,1.3013,0.9032,0
+1810,EInd004_M_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.0749,0.8696,0
+1811,EInd004_M_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.0535,0.8674,0
+1812,EInd004_M_Btk,asli,MP3 32 kbps,asli,asli,1,1.5749,0.9366,0
+1813,EInd004_M_Btk,asli,Telepon kabel G.711,asli,asli,1,1.6825,0.9362,0
+1814,EInd004_M_Btk,asli,Seluler 2G,asli,asli,1,0.822,0.8523,1
+1815,EInd004_M_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.6171,0.7719,3
+1816,EInd004_M_Btk,asli,Awal terpotong,asli,asli,1,1.3008,0.8873,0
+1817,EInd004_M_Btk,asli,Pembersih derau,asli,asli,1,1.5239,0.8846,0
+1818,EInd004_M_Btk,asli,Kecepatan -3%,asli,asli,1,1.3172,0.8988,0
+1819,EInd004_M_Btk,asli,Kecepatan +3%,asli,asli,1,1.3188,0.9014,0
+1820,EInd004_M_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.226,0.0,
+1821,EInd004_M_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3583,0.0,
+1822,EInd004_M_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3163,0.5158,
+1823,EInd004_M_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0597,0.8114,16
+1824,EInd004_M_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.309,0.8575,8
+1825,EInd005_F_Btk,asli,Kirim biasa,asli,asli,1,1.389,0.8923,0
+1826,EInd005_F_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1848,0.8631,1
+1827,EInd005_F_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.1158,0.8577,0
+1828,EInd005_F_Btk,asli,MP3 32 kbps,asli,asli,1,1.6362,0.937,0
+1829,EInd005_F_Btk,asli,Telepon kabel G.711,asli,asli,1,1.786,0.9189,0
+1830,EInd005_F_Btk,asli,Seluler 2G,asli,asli,1,0.9472,0.8273,3
+1831,EInd005_F_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.6274,0.7669,4
+1832,EInd005_F_Btk,asli,Awal terpotong,asli,asli,1,1.3574,0.8807,0
+1833,EInd005_F_Btk,asli,Pembersih derau,asli,asli,1,1.5932,0.8857,0
+1834,EInd005_F_Btk,asli,Kecepatan -3%,asli,asli,1,1.3982,0.8845,0
+1835,EInd005_F_Btk,asli,Kecepatan +3%,asli,asli,1,1.3621,0.8895,0
+1836,EInd005_F_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2828,0.0,
+1837,EInd005_F_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3687,0.0,
+1838,EInd005_F_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3581,0.519,
+1839,EInd005_F_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0207,0.8031,16
+1840,EInd005_F_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3568,0.8486,7
+1841,EInd006_M_Btk,asli,Kirim biasa,asli,asli,1,1.3802,0.8877,0
+1842,EInd006_M_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1289,0.8508,0
+1843,EInd006_M_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.1412,0.8394,0
+1844,EInd006_M_Btk,asli,MP3 32 kbps,asli,asli,1,1.6609,0.941,0
+1845,EInd006_M_Btk,asli,Telepon kabel G.711,asli,asli,1,1.7989,0.9302,0
+1846,EInd006_M_Btk,asli,Seluler 2G,asli,asli,1,1.0247,0.8506,0
+1847,EInd006_M_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.6739,0.7721,3
+1848,EInd006_M_Btk,asli,Awal terpotong,asli,asli,1,1.351,0.8719,0
+1849,EInd006_M_Btk,asli,Pembersih derau,asli,asli,1,1.5974,0.8795,0
+1850,EInd006_M_Btk,asli,Kecepatan -3%,asli,asli,1,1.3914,0.8863,0
+1851,EInd006_M_Btk,asli,Kecepatan +3%,asli,asli,1,1.4043,0.8817,0
+1852,EInd006_M_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3442,0.0,
+1853,EInd006_M_Btk,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5532,0.5166,
+1854,EInd006_M_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3302,0.5172,
+1855,EInd006_M_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1156,0.8027,16
+1856,EInd006_M_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3339,0.8472,8
+1857,EInd007_F_Btk,asli,Kirim biasa,asli,asli,1,1.2586,0.8983,0
+1858,EInd007_F_Btk,asli,Diteruskan sekali lagi,asli,asli,1,0.9901,0.8688,0
+1859,EInd007_F_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.014,0.8641,0
+1860,EInd007_F_Btk,asli,MP3 32 kbps,asli,asli,1,1.5856,0.9485,0
+1861,EInd007_F_Btk,asli,Telepon kabel G.711,asli,asli,1,1.602,0.9461,0
+1862,EInd007_F_Btk,asli,Seluler 2G,asli,asli,1,0.8329,0.8678,0
+1863,EInd007_F_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.5594,0.7854,2
+1864,EInd007_F_Btk,asli,Awal terpotong,asli,asli,1,1.2091,0.8827,0
+1865,EInd007_F_Btk,asli,Pembersih derau,asli,asli,1,1.466,0.8918,0
+1866,EInd007_F_Btk,asli,Kecepatan -3%,asli,asli,1,1.259,0.9049,0
+1867,EInd007_F_Btk,asli,Kecepatan +3%,asli,asli,1,1.3044,0.9013,0
+1868,EInd007_F_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1573,0.0,
+1869,EInd007_F_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3188,0.0,
+1870,EInd007_F_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2133,0.5228,
+1871,EInd007_F_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9538,0.8076,15
+1872,EInd007_F_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2865,0.8623,7
+1873,EInd008_M_Btk,asli,Kirim biasa,asli,asli,1,1.3799,0.9195,0
+1874,EInd008_M_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1241,0.8923,0
+1875,EInd008_M_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.1294,0.8873,0
+1876,EInd008_M_Btk,asli,MP3 32 kbps,asli,asli,1,1.6717,0.9549,0
+1877,EInd008_M_Btk,asli,Telepon kabel G.711,asli,asli,1,1.8139,0.9644,0
+1878,EInd008_M_Btk,asli,Seluler 2G,asli,asli,1,0.9336,0.8694,0
+1879,EInd008_M_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.8075,0.8229,1
+1880,EInd008_M_Btk,asli,Awal terpotong,asli,asli,1,1.3238,0.8987,0
+1881,EInd008_M_Btk,asli,Pembersih derau,asli,asli,1,1.5659,0.8994,0
+1882,EInd008_M_Btk,asli,Kecepatan -3%,asli,asli,1,1.3547,0.9156,0
+1883,EInd008_M_Btk,asli,Kecepatan +3%,asli,asli,1,1.3203,0.9152,0
+1884,EInd008_M_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2539,0.0,
+1885,EInd008_M_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3916,0.0,
+1886,EInd008_M_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3531,0.5183,
+1887,EInd008_M_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1716,0.8263,16
+1888,EInd008_M_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3952,0.8756,7
+1889,EInd009_F_Btk,asli,Kirim biasa,asli,asli,1,1.3181,0.9128,0
+1890,EInd009_F_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1037,0.882,0
+1891,EInd009_F_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.0746,0.8768,0
+1892,EInd009_F_Btk,asli,MP3 32 kbps,asli,asli,1,1.6078,0.9455,0
+1893,EInd009_F_Btk,asli,Telepon kabel G.711,asli,asli,1,1.7068,0.9392,0
+1894,EInd009_F_Btk,asli,Seluler 2G,asli,asli,1,0.9002,0.8577,0
+1895,EInd009_F_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.6946,0.802,3
+1896,EInd009_F_Btk,asli,Awal terpotong,asli,asli,1,1.2917,0.8896,0
+1897,EInd009_F_Btk,asli,Pembersih derau,asli,asli,1,1.4943,0.8921,0
+1898,EInd009_F_Btk,asli,Kecepatan -3%,asli,asli,1,1.2835,0.9085,0
+1899,EInd009_F_Btk,asli,Kecepatan +3%,asli,asli,1,1.3316,0.9083,0
+1900,EInd009_F_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3825,0.0,
+1901,EInd009_F_Btk,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4143,0.0,
+1902,EInd009_F_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3096,0.5183,
+1903,EInd009_F_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.101,0.8174,15
+1904,EInd009_F_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2803,0.8738,8
+1905,EInd010_M_Btk,asli,Kirim biasa,asli,asli,1,1.3342,0.8915,0
+1906,EInd010_M_Btk,asli,Diteruskan sekali lagi,asli,asli,1,1.1,0.8514,0
+1907,EInd010_M_Btk,asli,Kompresi berat 12 kbps,asli,asli,1,1.0761,0.8468,0
+1908,EInd010_M_Btk,asli,MP3 32 kbps,asli,asli,1,1.5666,0.9404,0
+1909,EInd010_M_Btk,asli,Telepon kabel G.711,asli,asli,1,1.7123,0.9585,0
+1910,EInd010_M_Btk,asli,Seluler 2G,asli,asli,1,0.9249,0.8635,0
+1911,EInd010_M_Btk,asli,Derau ruangan 20 dB,asli,asli,1,0.7403,0.8013,3
+1912,EInd010_M_Btk,asli,Awal terpotong,asli,asli,1,1.2277,0.8798,0
+1913,EInd010_M_Btk,asli,Pembersih derau,asli,asli,1,1.5215,0.878,0
+1914,EInd010_M_Btk,asli,Kecepatan -3%,asli,asli,1,1.299,0.8896,0
+1915,EInd010_M_Btk,asli,Kecepatan +3%,asli,asli,1,1.3316,0.8939,0
+1916,EInd010_M_Btk,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2381,0.0,
+1917,EInd010_M_Btk,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.6059,0.5194,
+1918,EInd010_M_Btk,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.335,0.5186,
+1919,EInd010_M_Btk,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.052,0.8164,15
+1920,EInd010_M_Btk,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3345,0.8464,8
+1921,EInd001_F_Jaw,asli,Kirim biasa,asli,asli,1,1.3836,0.9185,0
+1922,EInd001_F_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.1703,0.8911,0
+1923,EInd001_F_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.1595,0.8893,0
+1924,EInd001_F_Jaw,asli,MP3 32 kbps,asli,asli,1,1.6877,0.9525,0
+1925,EInd001_F_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.7799,0.9748,0
+1926,EInd001_F_Jaw,asli,Seluler 2G,asli,asli,1,1.0392,0.8551,0
+1927,EInd001_F_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.8336,0.8271,0
+1928,EInd001_F_Jaw,asli,Awal terpotong,asli,asli,1,1.3721,0.9032,0
+1929,EInd001_F_Jaw,asli,Pembersih derau,asli,asli,1,1.5482,0.8935,0
+1930,EInd001_F_Jaw,asli,Kecepatan -3%,asli,asli,1,1.3927,0.9144,0
+1931,EInd001_F_Jaw,asli,Kecepatan +3%,asli,asli,1,1.3852,0.9114,0
+1932,EInd001_F_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3505,0.0,
+1933,EInd001_F_Jaw,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5805,0.5149,
+1934,EInd001_F_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.4514,0.5231,
+1935,EInd001_F_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.1789,0.8277,16
+1936,EInd001_F_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3591,0.8835,7
+1937,EInd002_M_Jaw,asli,Kirim biasa,asli,asli,1,1.3173,0.9082,0
+1938,EInd002_M_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.0906,0.8726,0
+1939,EInd002_M_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.076,0.8667,0
+1940,EInd002_M_Jaw,asli,MP3 32 kbps,asli,asli,1,1.5312,0.9465,0
+1941,EInd002_M_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.7768,0.9605,0
+1942,EInd002_M_Jaw,asli,Seluler 2G,asli,asli,1,0.892,0.872,0
+1943,EInd002_M_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.7958,0.8311,0
+1944,EInd002_M_Jaw,asli,Awal terpotong,asli,asli,1,1.2396,0.8878,0
+1945,EInd002_M_Jaw,asli,Pembersih derau,asli,asli,1,1.4754,0.889,0
+1946,EInd002_M_Jaw,asli,Kecepatan -3%,asli,asli,1,1.2775,0.8994,0
+1947,EInd002_M_Jaw,asli,Kecepatan +3%,asli,asli,1,1.248,0.898,0
+1948,EInd002_M_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1945,0.0,
+1949,EInd002_M_Jaw,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5174,0.5121,
+1950,EInd002_M_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2729,0.5207,
+1951,EInd002_M_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0253,0.8253,15
+1952,EInd002_M_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3351,0.8587,8
+1953,EInd003_F_Jaw,asli,Kirim biasa,asli,asli,1,1.3662,0.9215,0
+1954,EInd003_F_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.1375,0.8931,0
+1955,EInd003_F_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.1054,0.8849,0
+1956,EInd003_F_Jaw,asli,MP3 32 kbps,asli,asli,1,1.6954,0.9569,0
+1957,EInd003_F_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.8386,0.9756,0
+1958,EInd003_F_Jaw,asli,Seluler 2G,asli,asli,1,1.033,0.8663,0
+1959,EInd003_F_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.837,0.8349,0
+1960,EInd003_F_Jaw,asli,Awal terpotong,asli,asli,1,1.2974,0.907,0
+1961,EInd003_F_Jaw,asli,Pembersih derau,asli,asli,1,1.5111,0.9017,0
+1962,EInd003_F_Jaw,asli,Kecepatan -3%,asli,asli,1,1.3622,0.9177,0
+1963,EInd003_F_Jaw,asli,Kecepatan +3%,asli,asli,1,1.3988,0.9151,0
+1964,EInd003_F_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2743,0.0,
+1965,EInd003_F_Jaw,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4515,0.0,
+1966,EInd003_F_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3672,0.514,
+1967,EInd003_F_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.183,0.8309,16
+1968,EInd003_F_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3954,0.8764,7
+1969,EInd004_M_Jaw,asli,Kirim biasa,asli,asli,1,1.1308,0.8869,0
+1970,EInd004_M_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,0.8892,0.8587,0
+1971,EInd004_M_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,0.9108,0.849,0
+1972,EInd004_M_Jaw,asli,MP3 32 kbps,asli,asli,1,1.418,0.9422,0
+1973,EInd004_M_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.5958,0.9696,0
+1974,EInd004_M_Jaw,asli,Seluler 2G,asli,asli,1,0.6757,0.8622,0
+1975,EInd004_M_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.673,0.8112,3
+1976,EInd004_M_Jaw,asli,Awal terpotong,asli,asli,1,1.1135,0.879,0
+1977,EInd004_M_Jaw,asli,Pembersih derau,asli,asli,1,1.2064,0.8801,0
+1978,EInd004_M_Jaw,asli,Kecepatan -3%,asli,asli,1,1.1439,0.8939,0
+1979,EInd004_M_Jaw,asli,Kecepatan +3%,asli,asli,1,1.1429,0.8965,0
+1980,EInd004_M_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1431,0.0,
+1981,EInd004_M_Jaw,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5358,0.5176,
+1982,EInd004_M_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1482,0.5216,
+1983,EInd004_M_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8538,0.8054,15
+1984,EInd004_M_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1181,0.8484,8
+1985,EInd005_F_Jaw,asli,Kirim biasa,asli,asli,1,1.2671,0.8988,0
+1986,EInd005_F_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.0143,0.8712,0
+1987,EInd005_F_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.0733,0.8623,0
+1988,EInd005_F_Jaw,asli,MP3 32 kbps,asli,asli,1,1.5663,0.9422,0
+1989,EInd005_F_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.6412,0.9507,0
+1990,EInd005_F_Jaw,asli,Seluler 2G,asli,asli,1,0.9056,0.8462,0
+1991,EInd005_F_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.6617,0.7929,1
+1992,EInd005_F_Jaw,asli,Awal terpotong,asli,asli,1,1.259,0.8906,0
+1993,EInd005_F_Jaw,asli,Pembersih derau,asli,asli,1,1.4686,0.8956,0
+1994,EInd005_F_Jaw,asli,Kecepatan -3%,asli,asli,1,1.3081,0.9026,0
+1995,EInd005_F_Jaw,asli,Kecepatan +3%,asli,asli,1,1.2668,0.9004,0
+1996,EInd005_F_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.296,0.0,
+1997,EInd005_F_Jaw,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.7656,0.5225,
+1998,EInd005_F_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3113,0.5232,
+1999,EInd005_F_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0613,0.8235,15
+2000,EInd005_F_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2442,0.8571,8
+2001,EInd006_M_Jaw,asli,Kirim biasa,asli,asli,1,1.2082,0.9,0
+2002,EInd006_M_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,0.992,0.8635,0
+2003,EInd006_M_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,0.9771,0.8561,0
+2004,EInd006_M_Jaw,asli,MP3 32 kbps,asli,asli,1,1.524,0.9402,0
+2005,EInd006_M_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.6825,0.9432,0
+2006,EInd006_M_Jaw,asli,Seluler 2G,asli,asli,1,0.8752,0.8671,0
+2007,EInd006_M_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.627,0.7911,2
+2008,EInd006_M_Jaw,asli,Awal terpotong,asli,asli,1,1.1281,0.8834,0
+2009,EInd006_M_Jaw,asli,Pembersih derau,asli,asli,1,1.3659,0.8771,0
+2010,EInd006_M_Jaw,asli,Kecepatan -3%,asli,asli,1,1.22,0.8992,0
+2011,EInd006_M_Jaw,asli,Kecepatan +3%,asli,asli,1,1.1952,0.8986,0
+2012,EInd006_M_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.217,0.0,
+2013,EInd006_M_Jaw,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5369,0.52,
+2014,EInd006_M_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2266,0.5237,
+2015,EInd006_M_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9341,0.8158,16
+2016,EInd006_M_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2055,0.8541,8
+2017,EInd007_F_Jaw,asli,Kirim biasa,asli,asli,1,1.2802,0.9054,0
+2018,EInd007_F_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.056,0.8744,0
+2019,EInd007_F_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.0348,0.8657,0
+2020,EInd007_F_Jaw,asli,MP3 32 kbps,asli,asli,1,1.5577,0.9461,0
+2021,EInd007_F_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.6672,0.943,0
+2022,EInd007_F_Jaw,asli,Seluler 2G,asli,asli,1,0.8583,0.8627,0
+2023,EInd007_F_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.6376,0.8098,0
+2024,EInd007_F_Jaw,asli,Awal terpotong,asli,asli,1,1.2522,0.8922,0
+2025,EInd007_F_Jaw,asli,Pembersih derau,asli,asli,1,1.4593,0.8941,0
+2026,EInd007_F_Jaw,asli,Kecepatan -3%,asli,asli,1,1.2859,0.9025,0
+2027,EInd007_F_Jaw,asli,Kecepatan +3%,asli,asli,1,1.2484,0.8989,0
+2028,EInd007_F_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2845,0.0,
+2029,EInd007_F_Jaw,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4564,0.0,
+2030,EInd007_F_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2979,0.5203,
+2031,EInd007_F_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0034,0.8215,14
+2032,EInd007_F_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2754,0.8653,7
+2033,EInd008_M_Jaw,asli,Kirim biasa,asli,asli,1,1.3225,0.9169,0
+2034,EInd008_M_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.1502,0.8875,0
+2035,EInd008_M_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.0961,0.8802,0
+2036,EInd008_M_Jaw,asli,MP3 32 kbps,asli,asli,1,1.5446,0.945,0
+2037,EInd008_M_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.7612,0.9612,0
+2038,EInd008_M_Jaw,asli,Seluler 2G,asli,asli,1,0.9358,0.878,0
+2039,EInd008_M_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.77,0.8168,0
+2040,EInd008_M_Jaw,asli,Awal terpotong,asli,asli,1,1.3063,0.9018,0
+2041,EInd008_M_Jaw,asli,Pembersih derau,asli,asli,1,1.4398,0.901,0
+2042,EInd008_M_Jaw,asli,Kecepatan -3%,asli,asli,1,1.3518,0.9156,0
+2043,EInd008_M_Jaw,asli,Kecepatan +3%,asli,asli,1,1.33,0.912,0
+2044,EInd008_M_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3079,0.0,
+2045,EInd008_M_Jaw,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4465,0.0,
+2046,EInd008_M_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3815,0.528,
+2047,EInd008_M_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0465,0.8251,16
+2048,EInd008_M_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3517,0.8732,7
+2049,EInd009_F_Jaw,asli,Kirim biasa,asli,asli,1,1.2723,0.9201,0
+2050,EInd009_F_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,1.0355,0.9002,0
+2051,EInd009_F_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,1.0379,0.8875,0
+2052,EInd009_F_Jaw,asli,MP3 32 kbps,asli,asli,1,1.5949,0.9509,0
+2053,EInd009_F_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.6288,0.9428,0
+2054,EInd009_F_Jaw,asli,Seluler 2G,asli,asli,1,0.912,0.8517,0
+2055,EInd009_F_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.6439,0.8074,1
+2056,EInd009_F_Jaw,asli,Awal terpotong,asli,asli,1,1.2663,0.9016,0
+2057,EInd009_F_Jaw,asli,Pembersih derau,asli,asli,1,1.4632,0.9067,0
+2058,EInd009_F_Jaw,asli,Kecepatan -3%,asli,asli,1,1.2407,0.9124,0
+2059,EInd009_F_Jaw,asli,Kecepatan +3%,asli,asli,1,1.2687,0.918,0
+2060,EInd009_F_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3095,0.0,
+2061,EInd009_F_Jaw,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4744,0.0,
+2062,EInd009_F_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3254,0.5197,
+2063,EInd009_F_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9692,0.8255,15
+2064,EInd009_F_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2633,0.8712,8
+2065,EInd010_M_Jaw,asli,Kirim biasa,asli,asli,1,1.1698,0.9058,0
+2066,EInd010_M_Jaw,asli,Diteruskan sekali lagi,asli,asli,1,0.9203,0.8647,0
+2067,EInd010_M_Jaw,asli,Kompresi berat 12 kbps,asli,asli,1,0.9379,0.8669,0
+2068,EInd010_M_Jaw,asli,MP3 32 kbps,asli,asli,1,1.491,0.9463,0
+2069,EInd010_M_Jaw,asli,Telepon kabel G.711,asli,asli,1,1.6033,0.9469,0
+2070,EInd010_M_Jaw,asli,Seluler 2G,asli,asli,1,0.7469,0.8713,0
+2071,EInd010_M_Jaw,asli,Derau ruangan 20 dB,asli,asli,1,0.5931,0.8035,0
+2072,EInd010_M_Jaw,asli,Awal terpotong,asli,asli,1,1.1256,0.8885,0
+2073,EInd010_M_Jaw,asli,Pembersih derau,asli,asli,1,1.3913,0.893,0
+2074,EInd010_M_Jaw,asli,Kecepatan -3%,asli,asli,1,1.1758,0.9086,0
+2075,EInd010_M_Jaw,asli,Kecepatan +3%,asli,asli,1,1.1514,0.9015,0
+2076,EInd010_M_Jaw,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1918,0.0,
+2077,EInd010_M_Jaw,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.2735,0.0,
+2078,EInd010_M_Jaw,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2874,0.5194,
+2079,EInd010_M_Jaw,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9603,0.818,15
+2080,EInd010_M_Jaw,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1712,0.8637,7
+2081,EInd001_F_Snd,asli,Kirim biasa,asli,asli,1,1.3241,0.9159,0
+2082,EInd001_F_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.1358,0.8824,0
+2083,EInd001_F_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0963,0.8829,0
+2084,EInd001_F_Snd,asli,MP3 32 kbps,asli,asli,1,1.6529,0.9503,0
+2085,EInd001_F_Snd,asli,Telepon kabel G.711,asli,asli,1,1.7469,0.9706,0
+2086,EInd001_F_Snd,asli,Seluler 2G,asli,asli,1,1.0335,0.8845,0
+2087,EInd001_F_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.8547,0.8321,0
+2088,EInd001_F_Snd,asli,Awal terpotong,asli,asli,1,1.3299,0.9048,0
+2089,EInd001_F_Snd,asli,Pembersih derau,asli,asli,1,1.5748,0.8966,0
+2090,EInd001_F_Snd,asli,Kecepatan -3%,asli,asli,1,1.2951,0.9177,0
+2091,EInd001_F_Snd,asli,Kecepatan +3%,asli,asli,1,1.3019,0.9157,0
+2092,EInd001_F_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2754,0.0,
+2093,EInd001_F_Snd,bermasalah,Tanda milik orang lain,isi berbeda,ditolak,1,0.5562,0.5194,
+2094,EInd001_F_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2412,0.5173,
+2095,EInd001_F_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0501,0.8315,16
+2096,EInd001_F_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3178,0.8762,8
+2097,EInd002_M_Snd,asli,Kirim biasa,asli,asli,1,1.2899,0.8917,0
+2098,EInd002_M_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0304,0.8591,0
+2099,EInd002_M_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0282,0.8531,0
+2100,EInd002_M_Snd,asli,MP3 32 kbps,asli,asli,1,1.6192,0.9358,0
+2101,EInd002_M_Snd,asli,Telepon kabel G.711,asli,asli,1,1.6912,0.9346,0
+2102,EInd002_M_Snd,asli,Seluler 2G,asli,asli,1,0.8748,0.8557,0
+2103,EInd002_M_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.6922,0.7967,2
+2104,EInd002_M_Snd,asli,Awal terpotong,asli,asli,1,1.2856,0.8816,0
+2105,EInd002_M_Snd,asli,Pembersih derau,asli,asli,1,1.4858,0.8837,0
+2106,EInd002_M_Snd,asli,Kecepatan -3%,asli,asli,1,1.2678,0.8959,0
+2107,EInd002_M_Snd,asli,Kecepatan +3%,asli,asli,1,1.274,0.8934,0
+2108,EInd002_M_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2086,0.0,
+2109,EInd002_M_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3458,0.0,
+2110,EInd002_M_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2771,0.5152,
+2111,EInd002_M_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0556,0.8112,16
+2112,EInd002_M_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2792,0.8486,8
+2113,EInd003_F_Snd,asli,Kirim biasa,asli,asli,1,1.2736,0.9026,0
+2114,EInd003_F_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0052,0.871,0
+2115,EInd003_F_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0081,0.8744,0
+2116,EInd003_F_Snd,asli,MP3 32 kbps,asli,asli,1,1.5633,0.9432,0
+2117,EInd003_F_Snd,asli,Telepon kabel G.711,asli,asli,1,1.7063,0.9545,0
+2118,EInd003_F_Snd,asli,Seluler 2G,asli,asli,1,0.8568,0.846,0
+2119,EInd003_F_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.6945,0.7966,2
+2120,EInd003_F_Snd,asli,Awal terpotong,asli,asli,1,1.242,0.8931,0
+2121,EInd003_F_Snd,asli,Pembersih derau,asli,asli,1,1.4436,0.8913,0
+2122,EInd003_F_Snd,asli,Kecepatan -3%,asli,asli,1,1.2567,0.9038,0
+2123,EInd003_F_Snd,asli,Kecepatan +3%,asli,asli,1,1.2616,0.906,0
+2124,EInd003_F_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.2809,0.0,
+2125,EInd003_F_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4438,0.0,
+2126,EInd003_F_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2496,0.5265,
+2127,EInd003_F_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9785,0.8249,15
+2128,EInd003_F_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1924,0.8639,8
+2129,EInd004_M_Snd,asli,Kirim biasa,asli,asli,1,1.2882,0.8955,0
+2130,EInd004_M_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0169,0.8617,0
+2131,EInd004_M_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0375,0.8533,0
+2132,EInd004_M_Snd,asli,MP3 32 kbps,asli,asli,1,1.5849,0.9392,0
+2133,EInd004_M_Snd,asli,Telepon kabel G.711,asli,asli,1,1.8221,0.9503,0
+2134,EInd004_M_Snd,asli,Seluler 2G,asli,asli,1,0.9034,0.8674,0
+2135,EInd004_M_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.7668,0.8021,0
+2136,EInd004_M_Snd,asli,Awal terpotong,asli,asli,1,1.2383,0.8808,0
+2137,EInd004_M_Snd,asli,Pembersih derau,asli,asli,1,1.5742,0.8847,0
+2138,EInd004_M_Snd,asli,Kecepatan -3%,asli,asli,1,1.2577,0.8988,0
+2139,EInd004_M_Snd,asli,Kecepatan +3%,asli,asli,1,1.2133,0.8982,0
+2140,EInd004_M_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1863,0.0,
+2141,EInd004_M_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3847,0.0,
+2142,EInd004_M_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2747,0.5212,
+2143,EInd004_M_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9957,0.8148,16
+2144,EInd004_M_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2762,0.8577,7
+2145,EInd005_F_Snd,asli,Kirim biasa,asli,asli,1,1.1964,0.9076,0
+2146,EInd005_F_Snd,asli,Diteruskan sekali lagi,asli,asli,1,0.9487,0.8738,0
+2147,EInd005_F_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,0.9961,0.8738,0
+2148,EInd005_F_Snd,asli,MP3 32 kbps,asli,asli,1,1.6013,0.9489,0
+2149,EInd005_F_Snd,asli,Telepon kabel G.711,asli,asli,1,1.6983,0.9591,0
+2150,EInd005_F_Snd,asli,Seluler 2G,asli,asli,1,0.8184,0.8698,0
+2151,EInd005_F_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.6356,0.812,1
+2152,EInd005_F_Snd,asli,Awal terpotong,asli,asli,1,1.2424,0.8886,0
+2153,EInd005_F_Snd,asli,Pembersih derau,asli,asli,1,1.459,0.8992,0
+2154,EInd005_F_Snd,asli,Kecepatan -3%,asli,asli,1,1.267,0.9093,0
+2155,EInd005_F_Snd,asli,Kecepatan +3%,asli,asli,1,1.2121,0.9036,0
+2156,EInd005_F_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1696,0.0,
+2157,EInd005_F_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4784,0.0,
+2158,EInd005_F_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.2967,0.5309,
+2159,EInd005_F_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.9281,0.8188,15
+2160,EInd005_F_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2144,0.8591,7
+2161,EInd006_M_Snd,asli,Kirim biasa,asli,asli,1,1.1446,0.8933,0
+2162,EInd006_M_Snd,asli,Diteruskan sekali lagi,asli,asli,1,0.9241,0.8659,0
+2163,EInd006_M_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,0.8992,0.8557,0
+2164,EInd006_M_Snd,asli,MP3 32 kbps,asli,asli,1,1.4483,0.9424,0
+2165,EInd006_M_Snd,asli,Telepon kabel G.711,asli,asli,1,1.6497,0.9595,0
+2166,EInd006_M_Snd,asli,Seluler 2G,asli,asli,1,0.7553,0.8706,0
+2167,EInd006_M_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.6011,0.8225,1
+2168,EInd006_M_Snd,asli,Awal terpotong,asli,asli,1,1.0786,0.8855,0
+2169,EInd006_M_Snd,asli,Pembersih derau,asli,asli,1,1.3958,0.8935,0
+2170,EInd006_M_Snd,asli,Kecepatan -3%,asli,asli,1,1.1401,0.9034,0
+2171,EInd006_M_Snd,asli,Kecepatan +3%,asli,asli,1,1.1251,0.9012,0
+2172,EInd006_M_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.0639,0.0,
+2173,EInd006_M_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.2987,0.0,
+2174,EInd006_M_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1103,0.5174,
+2175,EInd006_M_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8972,0.8126,15
+2176,EInd006_M_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1241,0.8521,7
+2177,EInd007_F_Snd,asli,Kirim biasa,asli,asli,1,1.2713,0.902,0
+2178,EInd007_F_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0634,0.875,0
+2179,EInd007_F_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0488,0.8712,0
+2180,EInd007_F_Snd,asli,MP3 32 kbps,asli,asli,1,1.5362,0.9422,0
+2181,EInd007_F_Snd,asli,Telepon kabel G.711,asli,asli,1,1.652,0.9541,0
+2182,EInd007_F_Snd,asli,Seluler 2G,asli,asli,1,0.8901,0.8647,0
+2183,EInd007_F_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.6321,0.8116,4
+2184,EInd007_F_Snd,asli,Awal terpotong,asli,asli,1,1.1936,0.888,0
+2185,EInd007_F_Snd,asli,Pembersih derau,asli,asli,1,1.4395,0.8902,0
+2186,EInd007_F_Snd,asli,Kecepatan -3%,asli,asli,1,1.2349,0.9064,0
+2187,EInd007_F_Snd,asli,Kecepatan +3%,asli,asli,1,1.241,0.9072,0
+2188,EInd007_F_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3882,0.0,
+2189,EInd007_F_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3395,0.0,
+2190,EInd007_F_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.3367,0.5168,
+2191,EInd007_F_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0286,0.8142,17
+2192,EInd007_F_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.2623,0.8599,7
+2193,EInd008_M_Snd,asli,Kirim biasa,asli,asli,1,1.2104,0.9197,0
+2194,EInd008_M_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0132,0.8925,0
+2195,EInd008_M_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.0197,0.8824,0
+2196,EInd008_M_Snd,asli,MP3 32 kbps,asli,asli,1,1.521,0.9503,0
+2197,EInd008_M_Snd,asli,Telepon kabel G.711,asli,asli,1,1.6971,0.9696,0
+2198,EInd008_M_Snd,asli,Seluler 2G,asli,asli,1,0.8594,0.8941,0
+2199,EInd008_M_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.7545,0.8341,0
+2200,EInd008_M_Snd,asli,Awal terpotong,asli,asli,1,1.2029,0.904,0
+2201,EInd008_M_Snd,asli,Pembersih derau,asli,asli,1,1.4008,0.9042,0
+2202,EInd008_M_Snd,asli,Kecepatan -3%,asli,asli,1,1.2332,0.9166,0
+2203,EInd008_M_Snd,asli,Kecepatan +3%,asli,asli,1,1.2166,0.9138,0
+2204,EInd008_M_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1934,0.0,
+2205,EInd008_M_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.3079,0.0,
+2206,EInd008_M_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1811,0.5181,
+2207,EInd008_M_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8898,0.8297,15
+2208,EInd008_M_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.1687,0.8784,8
+2209,EInd009_F_Snd,asli,Kirim biasa,asli,asli,1,1.1453,0.9155,0
+2210,EInd009_F_Snd,asli,Diteruskan sekali lagi,asli,asli,1,0.9245,0.8822,0
+2211,EInd009_F_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,0.9395,0.87,0
+2212,EInd009_F_Snd,asli,MP3 32 kbps,asli,asli,1,1.4451,0.9587,0
+2213,EInd009_F_Snd,asli,Telepon kabel G.711,asli,asli,1,1.5504,0.962,0
+2214,EInd009_F_Snd,asli,Seluler 2G,asli,asli,1,0.7157,0.8775,0
+2215,EInd009_F_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.5914,0.8221,0
+2216,EInd009_F_Snd,asli,Awal terpotong,asli,asli,1,1.1242,0.8973,0
+2217,EInd009_F_Snd,asli,Pembersih derau,asli,asli,1,1.3038,0.8944,0
+2218,EInd009_F_Snd,asli,Kecepatan -3%,asli,asli,1,1.141,0.912,0
+2219,EInd009_F_Snd,asli,Kecepatan +3%,asli,asli,1,1.1257,0.9114,0
+2220,EInd009_F_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.1571,0.0,
+2221,EInd009_F_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4531,0.0,
+2222,EInd009_F_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.1383,0.5154,
+2223,EInd009_F_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,0.8873,0.8229,15
+2224,EInd009_F_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.0934,0.8726,7
+2225,EInd010_M_Snd,asli,Kirim biasa,asli,asli,1,1.3476,0.8861,0
+2226,EInd010_M_Snd,asli,Diteruskan sekali lagi,asli,asli,1,1.0782,0.8432,0
+2227,EInd010_M_Snd,asli,Kompresi berat 12 kbps,asli,asli,1,1.1033,0.837,0
+2228,EInd010_M_Snd,asli,MP3 32 kbps,asli,asli,1,1.5771,0.935,0
+2229,EInd010_M_Snd,asli,Telepon kabel G.711,asli,asli,1,1.7286,0.9428,0
+2230,EInd010_M_Snd,asli,Seluler 2G,asli,asli,1,0.9188,0.8374,0
+2231,EInd010_M_Snd,asli,Derau ruangan 20 dB,asli,asli,1,0.7102,0.7822,3
+2232,EInd010_M_Snd,asli,Awal terpotong,asli,asli,1,1.2523,0.8727,0
+2233,EInd010_M_Snd,asli,Pembersih derau,asli,asli,1,1.5066,0.8796,0
+2234,EInd010_M_Snd,asli,Kecepatan -3%,asli,asli,1,1.3167,0.8841,0
+2235,EInd010_M_Snd,asli,Kecepatan +3%,asli,asli,1,1.2972,0.8875,0
+2236,EInd010_M_Snd,bermasalah,Rekaman asli tanpa tanda,tanpa tanda,ditolak,1,0.3216,0.0,
+2237,EInd010_M_Snd,bermasalah,Tanda milik orang lain,tanpa tanda,ditolak,1,0.4732,0.0,
+2238,EInd010_M_Snd,bermasalah,Tanda disalin ke pesan lain,isi berbeda,ditolak,1,1.327,0.5184,
+2239,EInd010_M_Snd,bermasalah,Sisipan 4 detik,ada sisipan,ditolak,1,1.0633,0.806,16
+2240,EInd010_M_Snd,bermasalah,Sisipan 2 detik bertanda,ada sisipan,ditolak,1,1.3465,0.8442,8
+2241,NInd201_M_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3192,0.0,
+2242,NInd201_M_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3752,0.5182,
+2243,NInd203_M_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2971,0.0,
+2244,NInd203_M_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3953,0.5158,
+2245,NInd205_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1876,0.0,
+2246,NInd205_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3788,0.5179,
+2247,NInd207_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3075,0.0,
+2248,NInd207_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3463,0.5315,
+2249,NInd209_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3314,0.0,
+2250,NInd209_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3302,0.531,
+2251,NInd211_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.4115,0.0,
+2252,NInd211_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2861,0.535,
+2253,NInd213_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2394,0.0,
+2254,NInd213_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3437,0.5175,
+2255,NInd215_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1951,0.0,
+2256,NInd215_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3981,0.5142,
+2257,NInd217_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2822,0.0,
+2258,NInd217_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3139,0.5304,
+2259,NInd219_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2478,0.0,
+2260,NInd219_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3853,0.5179,
+2261,NInd221_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2028,0.0,
+2262,NInd221_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3181,0.5171,
+2263,NInd223_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1109,0.0,
+2264,NInd223_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3431,0.517,
+2265,NInd225_M_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1996,0.0,
+2266,NInd225_M_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3505,0.526,
+2267,NInd227_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2524,0.0,
+2268,NInd227_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.4235,0.5176,
+2269,NInd229_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2015,0.0,
+2270,NInd229_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3951,0.52,
+2271,NInd231_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2163,0.0,
+2272,NInd231_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3478,0.5257,
+2273,NInd233_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1577,0.0,
+2274,NInd233_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3545,0.5214,
+2275,NInd235_F_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3041,0.0,
+2276,NInd235_F_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2968,0.5323,
+2277,NInd237_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1491,0.0,
+2278,NInd237_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3231,0.521,
+2279,NInd239_M_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2533,0.0,
+2280,NInd239_M_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3761,0.5211,
+2281,NInd241_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2921,0.0,
+2282,NInd241_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.4469,0.5166,
+2283,NInd243_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3018,0.0,
+2284,NInd243_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3485,0.5211,
+2285,NInd245_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1494,0.0,
+2286,NInd245_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3707,0.5281,
+2287,NInd247_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2435,0.0,
+2288,NInd247_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.4145,0.5268,
+2289,NInd249_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3168,0.0,
+2290,NInd249_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.412,0.5227,
+2291,NInd251_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.386,0.0,
+2292,NInd251_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3702,0.5286,
+2293,NInd253_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1102,0.0,
+2294,NInd253_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3206,0.5185,
+2295,NInd255_M_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.255,0.0,
+2296,NInd255_M_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3888,0.5157,
+2297,NInd257_F_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2666,0.0,
+2298,NInd257_F_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3644,0.5216,
+2299,NInd259_M_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1671,0.0,
+2300,NInd259_M_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3388,0.5199,
+2301,NInd261_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.4214,0.0,
+2302,NInd261_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3981,0.5286,
+2303,NInd263_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2664,0.0,
+2304,NInd263_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3518,0.5202,
+2305,NInd265_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2824,0.0,
+2306,NInd265_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3701,0.5189,
+2307,NInd267_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.272,0.0,
+2308,NInd267_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3347,0.5221,
+2309,NInd269_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3858,0.0,
+2310,NInd269_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3233,0.5211,
+2311,NInd271_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1543,0.0,
+2312,NInd271_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2677,0.5154,
+2313,NInd273_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2714,0.0,
+2314,NInd273_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3585,0.5195,
+2315,NInd275_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1571,0.0,
+2316,NInd275_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.4099,0.5155,
+2317,NInd277_M_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2999,0.0,
+2318,NInd277_M_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3792,0.5187,
+2319,NInd279_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2065,0.0,
+2320,NInd279_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.4118,0.5199,
+2321,NInd281_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2742,0.0,
+2322,NInd281_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3231,0.52,
+2323,NInd283_F_S,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2333,0.0,
+2324,NInd283_F_S,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3986,0.527,
+2325,NInd285_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2334,0.0,
+2326,NInd285_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2865,0.5158,
+2327,NInd287_F_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2651,0.0,
+2328,NInd287_F_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3289,0.5179,
+2329,NInd289_F_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.208,0.0,
+2330,NInd289_F_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3466,0.5188,
+2331,NInd291_M_U,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.3365,0.0,
+2332,NInd291_M_U,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3711,0.5151,
+2333,NInd293_F_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2345,0.0,
+2334,NInd293_F_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3273,0.5189,
+2335,NInd295_F_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.089,0.0,
+2336,NInd295_F_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2297,0.5162,
+2337,NInd297_F_B,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.2707,0.0,
+2338,NInd297_F_B,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.3564,0.5216,
+2339,NInd299_F_J,tiruan AI,Tiruan AI biasa,tanpa tanda,ditolak,1,0.1127,0.0,
+2340,NInd299_F_J,tiruan AI,Tiruan AI dengan tanda curian,isi berbeda,ditolak,1,1.2492,0.5235,
